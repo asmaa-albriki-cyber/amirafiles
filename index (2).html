@@ -1,0 +1,3035 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ملف الإنجاز الإلكتروني | أ. أميرة بنت ماهل البريكية</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cairo & Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <!-- QRCode.js Library for real scannable QR codes -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            tajawal: ['Tajawal', 'sans-serif'],
+          },
+          colors: {
+            emeraldRoyal: {
+              950: '#022c22',
+              900: '#064e3b',
+              800: '#065f46',
+              700: '#047857',
+              600: '#059669',
+              100: '#d1fae5',
+              50: '#ecfdf5',
+            },
+            goldRoyal: {
+              700: '#b45309',
+              600: '#d97706',
+              500: '#f59e0b',
+              400: '#fbbf24',
+              100: '#fef3c7',
+              50: '#fffbeb',
+            },
+            creamBg: '#faf9f5',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background-color: #faf9f5;
+      color: #1e293b;
+      overflow-x: hidden;
+    }
+
+    /* زخرفة إسلامية/هندسية خفيفة للخلفية الملكية */
+    .royal-pattern {
+      background-color: #064e3b;
+      background-image: radial-gradient(rgba(251, 191, 36, 0.14) 1.5px, transparent 1.5px),
+        radial-gradient(rgba(251, 191, 36, 0.08) 1.5px, #064e3b 1.5px);
+      background-size: 36px 36px;
+      background-position: 0 0, 18px 18px;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(217, 119, 6, 0.22);
+      box-shadow: 0 10px 30px -5px rgba(6, 78, 59, 0.08);
+    }
+
+    .gold-gradient-border {
+      position: relative;
+      border-radius: 1.25rem;
+      background: #ffffff;
+      box-shadow: 0 12px 32px rgba(6, 78, 59, 0.08);
+      border: 1px solid rgba(217, 119, 6, 0.3);
+    }
+
+    .section-reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .section-reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* تأثيرات النجوم التفاعلية */
+    .star-btn {
+      transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .star-btn:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+    .star-btn.active {
+      background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+      color: #ffffff;
+      border-color: #b45309;
+      box-shadow: 0 6px 18px rgba(217, 119, 6, 0.4);
+    }
+
+    /* تنسيق الطباعة */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+      .glass-card, .gold-gradient-border {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        break-inside: avoid;
+      }
+      section {
+        break-inside: avoid;
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+      }
+      .section-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-200 selection:text-emerald-950">
+
+  <!-- شريط التنقل العلوي المثبت -->
+  <nav class="sticky top-0 z-50 bg-emeraldRoyal-950/95 backdrop-blur-md text-white border-b-2 border-amber-500/60 shadow-lg no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- الشعار والعنوان -->
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center text-emeraldRoyal-950 font-black text-lg shadow-md group-hover:scale-105 transition">
+            <i class="fa-solid fa-award"></i>
+          </div>
+          <div>
+            <span class="font-extrabold text-base sm:text-lg tracking-wide text-amber-300 block leading-tight">ملف الإنجاز المهني</span>
+            <span class="text-xs text-emerald-200 block">أ. أميرة البريكية</span>
+          </div>
+        </a>
+
+        <!-- روابط التنقل للشاشات المتوسطة والكبيرة -->
+        <div class="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-bold">
+          <a href="#profile" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">البيانات والرؤية</a>
+          <a href="#diagnostic" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">الاختبار التشخيصي</a>
+          <a href="#hasad" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">مبادرة حصاد الأثر</a>
+          <a href="#sulooki" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">مبادرة بسلوكي أرتقي</a>
+          <a href="#parent-survey" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">استبيان أولياء الأمور</a>
+          <a href="#development" class="px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 hover:text-amber-300 transition">الإنماء المهني</a>
+        </div>
+
+        <!-- أزرار التحكم (طباعة + قائمة الجوال) -->
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="bg-gradient-to-l from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-emeraldRoyal-950 font-extrabold text-xs sm:text-sm px-3.5 py-2 rounded-xl shadow-md flex items-center gap-2 transition cursor-pointer">
+            <i class="fa-solid fa-print"></i>
+            <span>طباعة / PDF</span>
+          </button>
+          <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg bg-emeraldRoyal-800 text-amber-300 hover:bg-emeraldRoyal-700" aria-label="القائمة">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- قائمة الجوال المنسدلة -->
+    <div id="mobileMenu" class="hidden md:hidden bg-emeraldRoyal-900 border-t border-emeraldRoyal-700 px-4 pt-2 pb-4 space-y-1 text-sm font-bold">
+      <a href="#profile" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">البيانات الشخصية والرؤية</a>
+      <a href="#diagnostic" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">الاختبار التشخيصي وتحليله</a>
+      <a href="#hasad" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">مبادرة حصاد الأثر</a>
+      <a href="#sulooki" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">مبادرة بسلوكي أرتقي</a>
+      <a href="#parent-survey" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">استبيان آراء أولياء الأمور وتحليله</a>
+      <a href="#development" class="block px-3 py-2 rounded-lg hover:bg-emeraldRoyal-800 text-emerald-100">الإنماء المهني وتفعيل التقنية</a>
+    </div>
+  </nav>
+
+  <!-- القسم الافتتاحي الملكي (Hero Section) -->
+  <header id="hero" class="royal-pattern text-white relative overflow-hidden border-b-4 border-amber-500">
+    <!-- هالات ضوئية زخرفية -->
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 relative z-10">
+      <!-- الترويسة الرسمية لسلطنة عمان -->
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 bg-emeraldRoyal-950/60 border border-amber-400/30 rounded-2xl p-6 backdrop-blur-sm mb-10">
+        <div class="text-center md:text-right space-y-1">
+          <div class="inline-flex items-center gap-2 text-amber-300 font-bold text-sm mb-1">
+            <i class="fa-solid fa-crown"></i>
+            <span>سلطنة عُمان</span>
+          </div>
+          <h2 class="text-lg sm:text-xl font-extrabold text-white">وزارة التعليم</h2>
+          <p class="text-emerald-200 text-sm sm:text-base font-semibold">المديرية العامة للتعليم بمحافظة شمال الباطنة</p>
+          <p class="text-amber-300 font-bold text-sm sm:text-base">مدرسة شواطئ المعرفة للتعليم الأساسي (١–٤)</p>
+        </div>
+
+        <!-- شعار التميز الوسطي -->
+        <div class="flex flex-col items-center justify-center">
+          <div class="w-24 h-24 rounded-full bg-gradient-to-b from-amber-300 via-amber-500 to-amber-700 p-1 shadow-2xl">
+            <div class="w-full h-full rounded-full bg-emeraldRoyal-950 flex flex-col items-center justify-center text-center border border-amber-300/50">
+              <i class="fa-solid fa-graduation-cap text-amber-400 text-2xl mb-1"></i>
+              <span class="text-[11px] font-extrabold text-amber-200 tracking-wide">ملف الإنجاز</span>
+              <span class="text-[10px] text-emerald-300">٢٠٢٦–٢٠٢٧</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center md:text-left space-y-1">
+          <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/40 px-3 py-1 rounded-full text-xs font-bold">
+            العام الدراسي ٢٠٢٦ – ٢٠٢٧م
+          </span>
+          <h1 class="text-2xl sm:text-3xl font-black text-white mt-2">ملف الإنجاز الإلكتروني</h1>
+          <p class="text-emerald-200 text-sm font-medium">توثيق الأداء التربوي والمبادرات التعليمية</p>
+        </div>
+      </div>
+
+      <!-- بطاقة المعلمة التعريفية + الرؤية والرسالة -->
+      <div id="profile" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- بطاقة بيانات المعلمة -->
+        <div class="lg:col-span-7 bg-white/95 text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl border-t-4 border-amber-500">
+          <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5 border-b border-slate-200 pb-6">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-emeraldRoyal-800 to-emeraldRoyal-950 text-amber-400 flex items-center justify-center text-3xl font-black shadow-lg shrink-0 border-2 border-amber-400">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <div class="text-center sm:text-right">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full">بطاقة البيانات الشخصية والوظيفية</span>
+              <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-900 mt-2">أ. أميرة بنت ماهل بن عبيد البريكية</h2>
+              <p class="text-emeraldRoyal-700 font-bold text-base mt-1">معلمة مجال ثاني (الرياضيات والعلوم)</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+            <div class="bg-emeraldRoyal-50/70 border border-emeraldRoyal-200 rounded-xl p-4 flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-emeraldRoyal-800 text-amber-300 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-flask"></i>
+              </div>
+              <div>
+                <span class="text-xs text-slate-500 font-bold block">المؤهل العلمي</span>
+                <span class="text-sm sm:text-base font-extrabold text-emeraldRoyal-950">بكالوريوس علوم كيمياء</span>
+              </div>
+            </div>
+
+            <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-4 flex items-center gap-3.5">
+              <div class="w-10 h-10 rounded-lg bg-amber-600 text-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-calendar-check"></i>
+              </div>
+              <div>
+                <span class="text-xs text-slate-500 font-bold block">تاريخ التعيين</span>
+                <span class="text-sm sm:text-base font-extrabold text-slate-900">٨ / ٢٠١٨م</span>
+              </div>
+            </div>
+
+            <div class="sm:col-span-2 bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <div class="flex items-center gap-2 text-emeraldRoyal-900 font-extrabold text-sm mb-3">
+                <i class="fa-solid fa-users-rectangle text-amber-600"></i>
+                <span>الصفوف التي تدرسها (إجمالي ٦٤ طالباً وطالبة):</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-white border border-emerald-200 rounded-lg px-4 py-2.5 flex items-center justify-between shadow-sm">
+                  <span class="font-bold text-emeraldRoyal-900">الصف الثاني / ثالث</span>
+                  <span class="bg-emeraldRoyal-800 text-amber-300 text-xs font-extrabold px-2.5 py-1 rounded-full">٣١ طالباً</span>
+                </div>
+                <div class="bg-white border border-amber-200 rounded-lg px-4 py-2.5 flex items-center justify-between shadow-sm">
+                  <span class="font-bold text-emeraldRoyal-900">الصف الثاني / رابع</span>
+                  <span class="bg-amber-600 text-white text-xs font-extrabold px-2.5 py-1 rounded-full">٣٣ طالباً</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- بطاقة الرؤية والرسالة -->
+        <div class="lg:col-span-5 bg-emeraldRoyal-900/90 border border-amber-400/40 rounded-2xl p-6 sm:p-8 shadow-2xl flex flex-col justify-between backdrop-blur-md">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-11 h-11 rounded-xl bg-amber-500/20 border border-amber-400 text-amber-300 flex items-center justify-center text-xl">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <div>
+                <h3 class="text-xl font-black text-amber-300">الرؤية والرسالة</h3>
+                <p class="text-xs text-emerald-200">نحو تعليم ملهم وأثر تربوي مستدام</p>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div class="bg-emeraldRoyal-950/70 border-r-4 border-amber-400 rounded-xl p-4">
+                <h4 class="text-amber-300 font-extrabold text-sm mb-1.5 flex items-center gap-2">
+                  <i class="fa-solid fa-eye"></i>
+                  <span>الرؤية</span>
+                </h4>
+                <p class="text-emerald-50 text-sm leading-relaxed">
+                  إعداد جيل مبدع شغوف بالعلوم والرياضيات، يمتلك مهارات التفكير وحل المشكلات، وقادر على توظيف معارفه لبناء مستقبل مشرق لوطنه في بيئة تعليمية محفزة وقيم راسخة.
+                </p>
+              </div>
+
+              <div class="bg-emeraldRoyal-950/70 border-r-4 border-emerald-400 rounded-xl p-4">
+                <h4 class="text-emerald-300 font-extrabold text-sm mb-1.5 flex items-center gap-2">
+                  <i class="fa-solid fa-bullseye"></i>
+                  <span>الرسالة</span>
+                </h4>
+                <p class="text-emerald-50 text-sm leading-relaxed">
+                  تقديم تعليم نوعي متمايز يراعي الفروق الفردية، وتوظيف التقنيات الحديثة والمبادرات التربوية الهادفة لقياس أثر التعلم وتعزيز السلوك الإيجابي بالشراكة الفاعلة مع الأسرة والمجتمع المدرسي.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-emerald-700/60 flex items-center justify-between text-xs text-amber-200/90 font-bold">
+            <span><i class="fa-solid fa-school ml-1"></i> مدرسة شواطئ المعرفة</span>
+            <span><i class="fa-solid fa-star ml-1"></i> التميز المهني</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+    <!-- =====================================================================
+         القسم الأول: الاختبار التشخيصي وتحليل نتائجه
+    ====================================================================== -->
+    <section id="diagnostic" class="section-reveal space-y-8">
+      <!-- عنوان القسم -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-amber-500/40 pb-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emeraldRoyal-800 to-emeraldRoyal-950 text-amber-400 flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-file-signature"></i>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-amber-700 tracking-wide">المحور الأول</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-950">الاختبار التشخيصي وتحليل النتائج</h2>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-2 bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-extrabold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-calculator text-amber-600"></i>
+          مادة الرياضيات — الصف الثاني الأساسي
+        </span>
+      </div>
+
+      <!-- بطاقة ورقة الاختبار التشخيصي -->
+      <div class="gold-gradient-border p-6 sm:p-8">
+        <!-- ترويسة ورقة الاختبار -->
+        <div class="bg-gradient-to-l from-emeraldRoyal-900 to-emeraldRoyal-800 text-white rounded-xl p-5 mb-6 flex flex-col md:flex-row items-center justify-between gap-4">
+          <div class="text-center md:text-right">
+            <h3 class="text-xl sm:text-2xl font-black text-amber-300">الاختبار التشخيصي في مادة الرياضيات للصف الثاني</h3>
+            <p class="text-xs sm:text-sm text-emerald-100 mt-1">أداة تشخيصية لقياس المهارات الرياضية الأساسية في بداية العام الدراسي</p>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-bold">
+            <div class="bg-white/15 border border-white/25 px-3.5 py-2 rounded-lg">
+              اسم الطالب: <span class="text-amber-300">......................</span>
+            </div>
+            <div class="bg-white/15 border border-white/25 px-3.5 py-2 rounded-lg">
+              الصف: <span class="text-amber-300">............</span>
+            </div>
+            <div class="bg-amber-500 text-emeraldRoyal-950 px-4 py-2 rounded-lg font-black shadow">
+              الدرجة الكلية: ١٠
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-amber-50 border-r-4 border-amber-500 px-4 py-2.5 rounded-lg text-sm font-extrabold text-amber-950 mb-6 flex items-center gap-2">
+          <i class="fa-solid fa-circle-dot text-amber-600"></i>
+          <span>ظلل الشكل ( ◯ ) يمين الإجابة الصحيحة فيما يلي، وأجب عن الأسئلة المطلوبة:</span>
+        </div>
+
+        <!-- شبكة الأسئلة التسعة -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- سؤال 1 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">١</span>
+              <span>ضعف العدد ٢ هو:</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 text-center font-bold text-sm pr-2">
+              <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5 cursor-pointer hover:bg-emerald-50">
+                <span class="w-4 h-4 rounded-full border-2 border-emeraldRoyal-700 inline-block"></span>
+                <span>٤</span>
+              </label>
+              <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5 cursor-pointer hover:bg-emerald-50">
+                <span class="w-4 h-4 rounded-full border-2 border-emeraldRoyal-700 inline-block"></span>
+                <span>٨</span>
+              </label>
+              <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5 cursor-pointer hover:bg-emerald-50">
+                <span class="w-4 h-4 rounded-full border-2 border-emeraldRoyal-700 inline-block"></span>
+                <span>٧</span>
+              </label>
+              <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5 cursor-pointer hover:bg-emerald-50">
+                <span class="w-4 h-4 rounded-full border-2 border-emeraldRoyal-700 inline-block"></span>
+                <span>٦</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- سؤال 2 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٢</span>
+              <span>أكتب عدداً فردياً أقل من ١٠:</span>
+            </div>
+            <div class="bg-white border border-dashed border-emeraldRoyal-400 rounded-lg p-3 text-center text-slate-400 font-bold">
+              ....................................................
+            </div>
+          </div>
+
+          <!-- سؤال 3 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٣</span>
+              <span>أكمل السلسلة العددية التالية:</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-2 bg-white border border-slate-200 rounded-lg p-3 font-black text-base text-emeraldRoyal-900">
+              <span class="bg-emeraldRoyal-100 px-3 py-1 rounded-md">١٤</span>
+              <span>،</span>
+              <span class="bg-emeraldRoyal-100 px-3 py-1 rounded-md">١٣</span>
+              <span>،</span>
+              <span class="border-b-2 border-amber-500 w-10 text-center text-amber-600">.....</span>
+              <span>،</span>
+              <span class="border-b-2 border-amber-500 w-10 text-center text-amber-600">.....</span>
+              <span>،</span>
+              <span class="bg-emeraldRoyal-100 px-3 py-1 rounded-md">١٠</span>
+              <span>،</span>
+              <span class="border-b-2 border-amber-500 w-10 text-center text-amber-600">.....</span>
+            </div>
+          </div>
+
+          <!-- سؤال 4 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٤</span>
+              <span>أكمل الجمل العددية التالية:</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-center font-black text-base">
+              <div class="bg-white border border-slate-200 rounded-lg p-2.5 flex items-center justify-center gap-2">
+                <span>٣ +</span>
+                <span class="w-9 h-8 border-2 border-amber-500 rounded-md inline-block bg-amber-50/50"></span>
+                <span>= ١٠</span>
+              </div>
+              <div class="bg-white border border-slate-200 rounded-lg p-2.5 flex items-center justify-center gap-2">
+                <span>١ +</span>
+                <span class="w-9 h-8 border-2 border-amber-500 rounded-md inline-block bg-amber-50/50"></span>
+                <span>= ١٠</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- سؤال 5 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٥</span>
+              <span>حوط الأعداد الزوجية من بين الأعداد التالية:</span>
+            </div>
+            <div class="flex flex-wrap items-center justify-around gap-2 bg-white border border-slate-200 rounded-lg p-3 font-black text-lg text-slate-800">
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">٥</span>
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">٦</span>
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">٨</span>
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">١٥</span>
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">١٨</span>
+              <span class="px-3 py-1 rounded-full hover:bg-amber-100 cursor-pointer">١٩</span>
+            </div>
+          </div>
+
+          <!-- سؤال 6 و 7 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition space-y-3">
+            <div class="flex items-center justify-between bg-white border border-slate-200 rounded-lg p-3">
+              <div class="font-extrabold text-emeraldRoyal-950 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٦</span>
+                <span>أوجد ناتج الجمع: <strong>٥ + ٣ + ٧ =</strong></span>
+              </div>
+              <span class="border-b-2 border-amber-500 w-16 text-center font-bold text-amber-600">.........</span>
+            </div>
+            <div class="flex items-center justify-between bg-white border border-slate-200 rounded-lg p-3">
+              <div class="font-extrabold text-emeraldRoyal-950 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٧</span>
+                <span>أوجد ناتج الطرح: <strong>٦ – ٥ =</strong></span>
+              </div>
+              <span class="border-b-2 border-amber-500 w-16 text-center font-bold text-amber-600">.........</span>
+            </div>
+          </div>
+
+          <!-- سؤال 8: الإطارات العشرية (Ten Frames = 13) -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٨</span>
+                <span>ما العدد الذي تمثله الإطارات التي أمامك:</span>
+              </div>
+              <span class="border-b-2 border-amber-500 w-14 text-center font-bold text-amber-600">.......</span>
+            </div>
+            <!-- تمثيل بصري دقيق لإطارات العشرة (10 + 3 = 13) -->
+            <div class="flex flex-wrap items-center justify-center gap-4 bg-white border border-slate-200 rounded-lg p-3">
+              <!-- الإطار الأول: ١٠ دوائر مكتملة -->
+              <div class="grid grid-cols-5 border-2 border-emeraldRoyal-900 rounded overflow-hidden" title="إطار عشرة مكتمل">
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+              </div>
+              <!-- الإطار الثاني: ٣ دوائر -->
+              <div class="grid grid-cols-5 border-2 border-emeraldRoyal-900 rounded overflow-hidden" title="٣ عناصر إضافية">
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+                <div class="w-7 h-7 border border-slate-400"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سؤال 9 -->
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-emeraldRoyal-400 transition flex flex-col justify-between">
+            <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-800 text-amber-300 text-xs flex items-center justify-center">٩</span>
+              <span>أوجد ناتج الجمع: <strong>٥٠ + ٢ =</strong></span>
+            </div>
+            <div class="bg-white border border-dashed border-emeraldRoyal-400 rounded-lg p-3 text-center text-slate-400 font-bold">
+              ....................................................
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-4 border-t border-dashed border-amber-400 text-center font-extrabold text-emeraldRoyal-900 text-sm">
+          <i class="fa-solid fa-sparkles text-amber-500 ml-1"></i>
+          انتهت الأسئلة — تمنياتنا لكم بالنجاح والتوفيق
+          <i class="fa-solid fa-sparkles text-amber-500 mr-1"></i>
+        </div>
+      </div>
+
+      <!-- تحليل نتائج الاختبار التشخيصي بالرسوم البيانية التفاعلية -->
+      <div class="glass-card rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <h3 class="text-xl sm:text-2xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-chart-column text-amber-600"></i>
+              <span>تحليل نتائج الاختبار التشخيصي حسب المهارات</span>
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">مقارنة عدد الطلبة المتمكنين للمهارات الأساسية بين الصف الثاني/ثالث (٣١ طالباً) والصف الثاني/رابع (٣٣ طالباً)</p>
+          </div>
+          <div class="flex items-center gap-3 text-xs font-extrabold">
+            <span class="inline-flex items-center gap-1.5 bg-emeraldRoyal-100 text-emeraldRoyal-900 px-3 py-1.5 rounded-lg">
+              <span class="w-3 h-3 rounded-sm bg-emeraldRoyal-700 inline-block"></span> ثاني/ثالث (٣١)
+            </span>
+            <span class="inline-flex items-center gap-1.5 bg-amber-100 text-amber-900 px-3 py-1.5 rounded-lg">
+              <span class="w-3 h-3 rounded-sm bg-amber-500 inline-block"></span> ثاني/رابع (٣٣)
+            </span>
+          </div>
+        </div>
+
+        <!-- الرسم البياني التفاعلي -->
+        <div class="relative h-80 w-full">
+          <canvas id="diagnosticChart"></canvas>
+        </div>
+
+        <!-- ملخص رقمي سريع أسفل الرسم -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 mt-6 pt-6 border-t border-slate-200 text-center">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">الضعف</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">٢٦</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">٢٣</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">الزوجية والفردية</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">١٣</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٣</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">السلاسل العددية</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">١٤</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٣</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">الأزواج العددية</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">١١</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٦</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">الجمع</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">١٨</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٦</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <span class="text-xs font-bold text-slate-500 block">الطرح</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">١٥</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٣</span>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 col-span-2 sm:col-span-1">
+            <span class="text-xs font-bold text-slate-500 block">العد</span>
+            <span class="text-sm font-black text-emeraldRoyal-800">٢٢</span> <span class="text-xs text-slate-400">|</span> <span class="text-sm font-black text-amber-600">١٨</span>
+          </div>
+        </div>
+
+        <!-- الشرح الموضوعي والقراءة التربوية لنتائج الاختبار التشخيصي -->
+        <div class="mt-8 pt-6 border-t-2 border-amber-400/40 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-book-open-reader text-amber-600"></i>
+              <span>القراءة التربوية والشرح الموضوعي لنتائج الاختبار التشخيصي</span>
+            </h4>
+            <span class="text-xs font-extrabold bg-amber-100 text-amber-900 px-3 py-1 rounded-full self-start sm:self-center">تحليل وصفي وتشخيصي</span>
+          </div>
+
+          <!-- 1. القراءة العامة لمستوى الأداء -->
+          <div class="bg-emeraldRoyal-50/80 border-r-4 border-emeraldRoyal-800 rounded-xl p-4 sm:p-5 text-sm text-slate-800 leading-relaxed">
+            <strong class="text-emeraldRoyal-950 block mb-1 text-base"><i class="fa-solid fa-magnifying-glass-chart text-emerald-700 ml-1"></i> أولاً: القراءة العامة لمستوى الأداء في الصفين</strong>
+            أظهرت نتائج الاختبار التشخيصي في مادة الرياضيات للصف الثاني الأساسي — والمنفذ على إجمالي <strong>٦٤ طالباً وطالبة</strong> موزعين بين الصف <strong>الثاني/ثالث (٣١ طالباً)</strong> والصف <strong>الثاني/رابع (٣٣ طالباً)</strong> — تبايناً واضحاً في درجة تمكن الطلبة من المهارات الرياضية الأساسية المكتسبة في الصف الأول؛ حيث برزت كفاءة عالية في المهارات الحسية والمباشرة، مقابل الحاجة إلى تعزيز المهارات الذهنية والمنطقية.
+          </div>
+
+          <!-- 2. نقاط القوة والمهارات ذات الأولوية للعلاج -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <!-- أبرز نقاط القوة -->
+            <div class="bg-emerald-50/70 border border-emerald-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-black text-emerald-950 text-base flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-emerald-700 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-circle-check"></i></span>
+                <span>ثانياً: أبرز نقاط القوة لدى الطلبة</span>
+              </h5>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-800">
+                <li class="bg-white p-3 rounded-xl border border-emerald-100">
+                  <strong class="text-emerald-900 block mb-0.5">١. مهارة إيجاد الضعف (الأعلى تمكناً):</strong>
+                  حقق الصف الثاني/ثالث نسبة تمكن بلغت <strong>٨٣.٩٪</strong> (٢٦ من ٣١ طالباً)، وحقق الصف الثاني/رابع <strong>٦٩.٧٪</strong> (٢٣ من ٣٣ طالباً)، مما يعكس رسوخ مفهوم مضاعفة الأعداد البسيطة لدى غالبية الطلبة.
+                </li>
+                <li class="bg-white p-3 rounded-xl border border-emerald-100">
+                  <strong class="text-emerald-900 block mb-0.5">٢. مهارة العد باستخدام الإطارات العشرية:</strong>
+                  سجلت المرتبة الثانية في الأداء بنسبة <strong>٧١.٠٪</strong> في الصف الثاني/ثالث (٢٢ طالباً) و<strong>٥٤.٥٪</strong> في الصف الثاني/رابع (١٨ طالباً)، مما يؤكد فاعلية التمثيل البصري المحسوس في إدراك القيمة المكانية للأعداد.
+                </li>
+                <li class="bg-white p-3 rounded-xl border border-emerald-100">
+                  <strong class="text-emerald-900 block mb-0.5">٣. مهارة الجمع الأساسي:</strong>
+                  أظهر الطلبة أداءً متوسطاً إلى جيد في عمليات الجمع المباشر بنسبة <strong>٥٨.١٪</strong> في ثاني/ثالث (١٨ طالباً) و<strong>٤٨.٥٪</strong> في ثاني/رابع (١٦ طالباً).
+                </li>
+              </ul>
+            </div>
+
+            <!-- المهارات ذات الأولوية للعلاج -->
+            <div class="bg-rose-50/60 border border-rose-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-black text-rose-950 text-base flex items-center gap-2">
+                <span class="w-8 h-8 rounded-lg bg-rose-700 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                <span>ثالثاً: المهارات ذات الأولوية للعلاج</span>
+              </h5>
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-800">
+                <li class="bg-white p-3 rounded-xl border border-rose-100">
+                  <strong class="text-rose-900 block mb-0.5">١. تمييز الأعداد الزوجية والفردية:</strong>
+                  سجلت أدنى مستوى تمكن في الصفين بواقع <strong>١٣ طالباً فقط</strong> في كل صف (بنسبة <strong>٤١.٩٪</strong> في ثاني/ثالث و<strong>٣٩.٤٪</strong> في ثاني/رابع)، ما يستدعي توظيف ألعاب التصنيف والتكوين الزوجي.
+                </li>
+                <li class="bg-white p-3 rounded-xl border border-rose-100">
+                  <strong class="text-rose-900 block mb-0.5">٢. الأزواج العددية للعدد ١٠:</strong>
+                  بلغت نسبة التمكن <strong>٣٥.٥٪</strong> في ثاني/ثالث (١١ طالباً) و<strong>٤٨.٥٪</strong> في ثاني/رابع (١٦ طالباً)، وهي مهارة محورية للحساب الذهني السريع.
+                </li>
+                <li class="bg-white p-3 rounded-xl border border-rose-100">
+                  <strong class="text-rose-900 block mb-0.5">٣. إكمال السلاسل العددية التنازلية ومهارة الطرح:</strong>
+                  تراوحت نسب التمكن فيها بين <strong>٣٩.٤٪ و٤٨.٤٪</strong> في الصفين، نتيجة صعوبة العد التنازلي وإيجاد الفروق العددية لدى بعض الطلبة.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3. الإجراءات التربوية والعلاجية المتخذة -->
+          <div class="bg-emeraldRoyal-950 text-white rounded-2xl p-5 sm:p-6 border-t-4 border-amber-400 space-y-3">
+            <h5 class="font-black text-amber-300 text-base flex items-center gap-2">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <span>رابعاً: الإجراءات التربوية والعلاجية المتخذة بناءً على نتائج التشخيص</span>
+            </h5>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm text-emerald-50">
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <strong class="text-amber-300 block mb-1">تصنيف الطلبة:</strong>
+                توزيع الطلبة إلى مجموعات مرنة (علاجية، متوسطة، إثرائية) لتقديم أنشطة متمايزة تراعي الفروق الفردية.
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <strong class="text-amber-300 block mb-1">الربط بمبادرة «حصاد الأثر»:</strong>
+                تضمين مهارات السلاسل العددية والأزواج العددية والأعداد الفردية والزوجية في بطاقات الحصاد الأسبوعية لقياس التحسن المستمر.
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <strong class="text-amber-300 block mb-1">التعلم بالمحسوسات:</strong>
+                توظيف الإطارات العشرية والمكعبات التركيبية وخط الأعداد في التهيئة اليومية للحصص الدراسية.
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <strong class="text-amber-300 block mb-1">الشراكة مع الأسرة:</strong>
+                تزويد أولياء الأمور بأوراق عمل علاجية مبسطة ومقاطع تفاعلية لمتابعة أبنائهم في المنزل.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         القسم الثاني: مبادرة «حصاد الأثر»
+    ====================================================================== -->
+    <section id="hasad" class="section-reveal space-y-8">
+      <!-- عنوان القسم -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-amber-500/40 pb-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-700 to-emeraldRoyal-950 text-amber-300 flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-amber-700 tracking-wide">المبادرة التربوية الأولى</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-950">مبادرة «حصاد الأثر»</h2>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-2 bg-amber-100 text-amber-900 text-xs font-extrabold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-leaf text-emerald-700"></i>
+          معلمات الصف الثاني — المجال الثاني / الرياضيات
+        </span>
+      </div>
+
+      <!-- البوستر البصري الفاخر لمبادرة حصاد الأثر -->
+      <div class="rounded-3xl overflow-hidden shadow-2xl border-2 border-emerald-700/30 bg-gradient-to-br from-emerald-50 via-white to-amber-50 p-6 sm:p-10 relative">
+        <div class="flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm font-extrabold text-emeraldRoyal-900 border-b border-emerald-200 pb-4 gap-2">
+          <span><i class="fa-solid fa-building-columns text-amber-600 ml-1"></i> وزارة التعليم — مدرسة شواطئ المعرفة</span>
+          <span class="bg-emerald-100 text-emerald-900 px-3 py-1 rounded-full">معلمات الصف الثاني | المجال الثاني / الرياضيات</span>
+        </div>
+
+        <div class="text-center my-8">
+          <span class="inline-block text-emerald-700 font-extrabold text-sm tracking-widest mb-1">مبادرة تربوية رائدة</span>
+          <h3 class="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-l from-emeraldRoyal-900 via-emerald-700 to-emeraldRoyal-800 py-1">
+            حصاد الأثر
+          </h3>
+          <div class="inline-flex items-center gap-2 bg-gradient-to-l from-emerald-800 to-emerald-700 text-white font-extrabold text-sm sm:text-base px-6 py-2 rounded-full shadow-lg mt-3">
+            <i class="fa-solid fa-sprout text-amber-300"></i>
+            <span>معاً .. نغرس اليوم لنحصد غداً</span>
+            <i class="fa-solid fa-wheat-awn text-amber-300"></i>
+          </div>
+        </div>
+
+        <!-- الأركان الخمسة (أوراق الشجرة) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 my-8">
+          <div class="bg-amber-100/90 border-2 border-amber-400 rounded-2xl p-4 text-center shadow-sm hover:-translate-y-1 transition">
+            <div class="w-11 h-11 mx-auto rounded-full bg-amber-500 text-white flex items-center justify-center text-lg mb-2 shadow">
+              <i class="fa-solid fa-lightbulb"></i>
+            </div>
+            <h4 class="font-black text-amber-950 text-sm">بيئة تعليمية محفزة</h4>
+          </div>
+
+          <div class="bg-emerald-100/90 border-2 border-emerald-500 rounded-2xl p-4 text-center shadow-sm hover:-translate-y-1 transition">
+            <div class="w-11 h-11 mx-auto rounded-full bg-emerald-600 text-white flex items-center justify-center text-lg mb-2 shadow">
+              <i class="fa-solid fa-user-graduate"></i>
+            </div>
+            <h4 class="font-black text-emerald-950 text-sm">طالبات مهتمون</h4>
+          </div>
+
+          <div class="bg-teal-100/90 border-2 border-teal-500 rounded-2xl p-4 text-center shadow-sm hover:-translate-y-1 transition">
+            <div class="w-11 h-11 mx-auto rounded-full bg-teal-600 text-white flex items-center justify-center text-lg mb-2 shadow">
+              <i class="fa-solid fa-gears"></i>
+            </div>
+            <h4 class="font-black text-teal-950 text-sm">مهارات مستدامة</h4>
+          </div>
+
+          <div class="bg-rose-100/90 border-2 border-rose-400 rounded-2xl p-4 text-center shadow-sm hover:-translate-y-1 transition">
+            <div class="w-11 h-11 mx-auto rounded-full bg-rose-600 text-white flex items-center justify-center text-lg mb-2 shadow">
+              <i class="fa-solid fa-heart"></i>
+            </div>
+            <h4 class="font-black text-rose-950 text-sm">قيم راسخة</h4>
+          </div>
+
+          <div class="bg-purple-100/90 border-2 border-purple-400 rounded-2xl p-4 text-center shadow-sm hover:-translate-y-1 transition sm:col-span-2 lg:col-span-1">
+            <div class="w-11 h-11 mx-auto rounded-full bg-purple-600 text-white flex items-center justify-center text-lg mb-2 shadow">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h4 class="font-black text-purple-950 text-sm">مجتمع مدرسي متكامل</h4>
+          </div>
+        </div>
+
+        <!-- فريق الإشراف والتنفيذ -->
+        <div class="bg-emeraldRoyal-950 text-white rounded-2xl p-4 sm:p-5 text-center text-xs sm:text-sm space-y-2 border border-amber-400/40">
+          <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-amber-300 font-bold">
+            <span>مديرة المدرسة: صالحة البلوشية</span>
+            <span class="text-emerald-600">|</span>
+            <span>مساعدة المديرة: موزة النخيلية</span>
+            <span class="text-emerald-600">|</span>
+            <span>المعلمة الأولى: موزة البريكية</span>
+          </div>
+          <div class="text-emerald-100 font-semibold">
+            تنفيذ المعلمات: <span class="text-white font-extrabold">سامية البادية</span> | <span class="text-white font-extrabold">عذراء الرئيسية</span> | <span class="text-amber-300 font-extrabold">أميرة البريكية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- بطاقة توصيف مبادرة حصاد الأثر وأهدافها ومراحلها -->
+      <div class="glass-card rounded-2xl p-6 sm:p-8 space-y-8">
+        <div>
+          <h3 class="text-xl font-black text-emeraldRoyal-950 mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-clipboard-list text-amber-600"></i>
+            <span>بطاقة توصيف مبادرة «حصاد الأثر»</span>
+          </h3>
+          <div class="overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full text-sm text-right">
+              <tbody class="divide-y divide-slate-200">
+                <tr>
+                  <th class="bg-emeraldRoyal-900 text-amber-300 font-extrabold p-3.5 w-1/3 sm:w-1/4">اسم المبادرة</th>
+                  <td class="bg-white p-3.5 font-black text-emeraldRoyal-950">حصاد الأثر</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">الجهة المقترحة للمشروع</th>
+                  <td class="bg-white p-3.5 font-semibold">معلمات الصف الثاني من المجال الثاني</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">الفترة الزمنية للمشروع</th>
+                  <td class="bg-white p-3.5 font-semibold">العام الدراسي ٢٠٢٦–٢٠٢٧م</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">المحور الاستراتيجي</th>
+                  <td class="bg-white p-3.5 leading-relaxed">صناعة أثر تربوي مستدام ينعكس إيجاباً على تعلم الطلبة وجودة البيئة المدرسية وتحسين نواتج التعلم وقياس أثرها.</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">الهدف الاستراتيجي</th>
+                  <td class="bg-white p-3.5 font-bold text-emeraldRoyal-800">قياس أثر تعلم الطلبة بشكل أسبوعي.</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">الفئة المستهدفة</th>
+                  <td class="bg-white p-3.5 font-semibold">طلاب الصف الثاني بالمدرسة.</td>
+                </tr>
+                <tr>
+                  <th class="bg-emeraldRoyal-50 text-emeraldRoyal-900 font-extrabold p-3.5">ماهية المشروع وأهميته</th>
+                  <td class="bg-white p-3.5 leading-relaxed">
+                    مبادرة تهتم بقياس أثر التعلم لدى طلبة الصف الثاني في مادة الرياضيات، من خلال نشاط «الحصاد» حيث يوثق الطلبة أهم المهارات والمعارف المكتسبة وقياس الاستيعاب، مع تقديم التغذية الراجعة المناسبة للطلبة، وتوظيف نتائج التقييم في تحديد جوانب القوة وتعزيزها، وجوانب الضعف ومعالجتها وتعزيز التأمل. وتكمن أهمية المبادرة في الوقوف على مدى استفادة الطلبة مما تم تعلمه، والتأكد من قدرتهم على توظيف المهارات والمعارف الرياضية في مواقف متنوعة، بما يسهم في رفع المستوى التحصيلي وتحسين جودة العملية التعليمية.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- الأهداف الثمانية + العائد التربوي -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="lg:col-span-2 bg-slate-50 border border-slate-200 rounded-2xl p-5">
+            <h4 class="font-black text-emeraldRoyal-900 text-base mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-bullseye text-amber-600"></i>
+              <span>أهداف المشروع (٨ أهداف رئيسية)</span>
+            </h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">١</span>
+                <span>قياس أثر التعلم لدى طلبة الصف الثاني في مادة الرياضيات.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٢</span>
+                <span>رفع المستوى التحصيلي للطلبة في مادة الرياضيات.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٣</span>
+                <span>تعزيز تمكن الطلبة للمهارات الرياضية الأساسية.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٤</span>
+                <span>معالجة جوانب الضعف لدى الطلبة من خلال أنشطة علاجية مناسبة.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٥</span>
+                <span>تنمية مهارات التفكير وحل المشكلات لدى الطلبة.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٦</span>
+                <span>توظيف المهارات الرياضية في مواقف تعليمية وحياتية متنوعة.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٧</span>
+                <span>تعزيز دافعية الطلبة نحو تعلم مادة الرياضيات.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-slate-200 flex items-start gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-emeraldRoyal-800 text-amber-300 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">٨</span>
+                <span>تقديم التغذية الراجعة المستمرة للطلبة وأولياء الأمور.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- العائد التربوي وأدوات التقييم -->
+          <div class="space-y-4 flex flex-col justify-between">
+            <div class="bg-gradient-to-br from-amber-50 to-amber-100/70 border border-amber-300 rounded-2xl p-5">
+              <h4 class="font-black text-amber-950 text-base mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-hand-holding-heart text-amber-600"></i>
+                <span>العائد التربوي للمشروع</span>
+              </h4>
+              <p class="text-sm text-amber-950/90 leading-relaxed">
+                تحسين مستوى التحصيل الدراسي لدى طلبة الصف الثاني، وتنمية قدرتهم على تطبيق ما تعلموه في مواقف متنوعة، إلى جانب مساعدة المعلمة في تحديد احتياجات الطلبة وبناء أنشطة علاجية وإثرائية مناسبة لهم.
+              </p>
+            </div>
+
+            <div class="bg-emeraldRoyal-50 border border-emeraldRoyal-200 rounded-2xl p-5 space-y-3 text-sm">
+              <div>
+                <span class="font-black text-emeraldRoyal-900 block mb-1"><i class="fa-solid fa-toolbox text-amber-600 ml-1"></i> أدوات تقييم المشروع:</span>
+                <p class="text-slate-700">نشاط حصاد أسبوعي • استمارة درجات الطلاب</p>
+              </div>
+              <div class="border-t border-emerald-200 pt-2">
+                <span class="font-black text-emeraldRoyal-900 block mb-1"><i class="fa-solid fa-binoculars text-amber-600 ml-1"></i> الرؤية المستقبلية:</span>
+                <p class="text-slate-700">توسيع المبادرة لتشمل جميع الصفوف والمراحل الدراسية، وتبادل الخبرات بين المدارس.</p>
+              </div>
+              <div class="border-t border-emerald-200 pt-2">
+                <span class="font-black text-rose-800 block mb-1"><i class="fa-solid fa-triangle-exclamation text-rose-600 ml-1"></i> الصعوبات:</span>
+                <p class="text-slate-700">ضيق الوقت خلال الحصة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- مراحل المشروع -->
+        <div>
+          <h4 class="font-black text-emeraldRoyal-900 text-lg mb-4 flex items-center gap-2">
+            <i class="fa-solid fa-timeline text-amber-600"></i>
+            <span>مراحل تنفيذ المشروع والخطة الزمنية</span>
+          </h4>
+          <div class="overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full text-sm text-right">
+              <thead class="bg-emeraldRoyal-900 text-white">
+                <tr>
+                  <th class="p-3.5 w-1/5">مراحل المشروع</th>
+                  <th class="p-3.5 w-3/5">الأنشطة والإجراءات التنفيذية</th>
+                  <th class="p-3.5 w-1/5">جهات التنفيذ</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 bg-white">
+                <tr>
+                  <td class="p-4 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50 align-top">١. التخطيط</td>
+                  <td class="p-4 space-y-1.5 leading-relaxed">
+                    <p>• اجتماع معلمات المجال الثاني لإعداد توصيف المشروع وتحديد أهدافه وآلية تنفيذه.</p>
+                    <p>• اختيار اسم للمشروع «حصاد الأثر» وتحديد المهارات الرياضية المستهدفة لدى طلبة الصف الثاني.</p>
+                    <p>• إعداد أدوات لقياس أثر التعلم لدى الطلبة ووضع خطة زمنية للتنفيذ والمتابعة.</p>
+                  </td>
+                  <td class="p-4 font-bold text-slate-700 align-top">معلمات الصف الثاني من المجال الثاني</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-black text-amber-800 bg-amber-50/50 align-top">٢. التنفيذ والمتابعة</td>
+                  <td class="p-4 space-y-2 leading-relaxed">
+                    <p class="font-bold text-emeraldRoyal-900">تنفيذ نشاط الحصاد بما يتناسب مع مستويات الطلاب والمهارات المطلوبة:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+                      <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+                        <strong class="text-emeraldRoyal-800 block">شهر سبتمبر (لجميع الطلاب):</strong>
+                        كتابة أعداد + سلسلة عددية + سؤال من دروس الأسبوع.
+                      </div>
+                      <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+                        <strong class="text-emeraldRoyal-800 block">شهر أكتوبر:</strong>
+                        ١) حصاد علاجي (قراءة وكتابة أعداد + سلسلة عددية).<br>
+                        ٢) حصاد إثرائي (قراءة وكتابة أعداد + سلسلة عددية + سؤال إثرائي).
+                      </div>
+                      <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+                        <strong class="text-emeraldRoyal-800 block">شهر نوفمبر:</strong>
+                        تطبيق مستويات متمايزة (١- علاجي، ٢- إثرائي، ٣- متوسط) بنفس المهارات.
+                      </div>
+                      <div class="bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+                        <strong class="text-emeraldRoyal-800 block">شهر ديسمبر:</strong>
+                        اختبار بعدي وتكريم الطلبة الذين تحسنوا في المستوى.
+                      </div>
+                    </div>
+                    <p>• متابعة أداء الطلبة بصورة مستمرة، تقديم التغذية الراجعة، وإشراك ولي الأمر في المتابعة المنزلية.</p>
+                  </td>
+                  <td class="p-4 font-bold text-slate-700 align-top">معلمات الصف الثاني المجال الثاني</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50 align-top">٣. التقويم</td>
+                  <td class="p-4">قياس مستوى الطلبة في نهاية تنفيذ المبادرة (اختبار بعدي).</td>
+                  <td class="p-4 font-bold text-slate-700 align-top">معلمات الصف الثاني المجال الثاني</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- معاينة استمارة حصاد الأثر القابلة للطي -->
+        <div class="border border-emerald-200 rounded-2xl overflow-hidden bg-slate-50">
+          <button id="toggleRosterBtn" type="button" class="w-full px-5 py-4 bg-emeraldRoyal-50 hover:bg-emeraldRoyal-100/80 flex items-center justify-between text-right font-black text-emeraldRoyal-950 transition cursor-pointer">
+            <span class="flex items-center gap-2">
+              <i class="fa-solid fa-table-cells text-amber-600"></i>
+              <span>نموذج استمارة رصد درجات «حصاد الأثر» (من ١ إلى ٣٢ — الأعمدة ١ إلى ١٠)</span>
+            </span>
+            <span class="text-xs bg-emeraldRoyal-800 text-amber-300 px-3 py-1 rounded-full flex items-center gap-1">
+              <span id="rosterBtnText">عرض الاستمارة</span>
+              <i id="rosterBtnIcon" class="fa-solid fa-chevron-down"></i>
+            </span>
+          </button>
+          <div id="rosterContainer" class="hidden p-4 overflow-x-auto bg-white">
+            <table class="w-full text-xs text-center border-collapse border border-slate-300">
+              <thead class="bg-emeraldRoyal-900 text-white">
+                <tr>
+                  <th class="border border-slate-300 p-2 w-12">الرقم</th>
+                  <th class="border border-slate-300 p-2 text-right w-48">اسم الطالب / الطالبة</th>
+                  <th class="border border-slate-300 p-2">١</th>
+                  <th class="border border-slate-300 p-2">٢</th>
+                  <th class="border border-slate-300 p-2">٣</th>
+                  <th class="border border-slate-300 p-2">٤</th>
+                  <th class="border border-slate-300 p-2">٥</th>
+                  <th class="border border-slate-300 p-2">٦</th>
+                  <th class="border border-slate-300 p-2">٧</th>
+                  <th class="border border-slate-300 p-2">٨</th>
+                  <th class="border border-slate-300 p-2">٩</th>
+                  <th class="border border-slate-300 p-2">١٠</th>
+                </tr>
+              </thead>
+              <tbody id="rosterTableBody" class="divide-y divide-slate-200">
+                <!-- يتم توليد الصفوف ١-٣٢ تلقائياً عبر الجافاسكربت -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           تحليل نتائج استمارة حصاد الأثر (تبويبات تفاعلية للصفين ٢/٤ و ٢/٣)
+      ==================================================================== -->
+      <div class="gold-gradient-border p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-5">
+          <div>
+            <h3 class="text-xl sm:text-2xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-chart-pie text-amber-600"></i>
+              <span>تحليل نتائج استمارة «حصاد الأثر»</span>
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">اختر الصف الدراسي لاستعراض جدول التوزيع التكراري، الرسم البياني، وقائمة الطلاب المحتاجين للدعم:</p>
+          </div>
+
+          <!-- أزرار التبويب بين الصفين -->
+          <div class="inline-flex bg-slate-100 p-1.5 rounded-xl border border-slate-200 self-start">
+            <button id="tabBtn24" onclick="switchHasadTab('24')" class="px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer">
+              الصف ٢/٤ (٣٣ طالباً)
+            </button>
+            <button id="tabBtn23" onclick="switchHasadTab('23')" class="px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer">
+              الصف ٢/٣ (٣١ طالباً)
+            </button>
+          </div>
+        </div>
+
+        <!-- محتوى تبويب الصف ٢/٤ -->
+        <div id="tabContent24" class="space-y-6">
+          <div class="bg-emeraldRoyal-50 border-r-4 border-emeraldRoyal-700 p-4 rounded-xl text-xs sm:text-sm text-emeraldRoyal-950">
+            <strong>ملاحظة المقياس (الصف ٢/٤ — ٣٣ طالباً وطالبة):</strong> تم اعتماد الدرجات النهائية الواضحة في الاستمارة وتوزيعها وفق المقياس المعتمد: <strong>دون المستوى (٠، ١)</strong>، <strong>متوسط (٢، ٣)</strong>، و<strong>حقق المستوى (٤، ٥، ٦)</strong>.
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- الجدول -->
+            <div class="lg:col-span-6 overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+              <table class="w-full text-xs sm:text-sm text-center">
+                <thead class="bg-emeraldRoyal-900 text-white">
+                  <tr>
+                    <th class="p-2.5">العمود</th>
+                    <th class="p-2.5 bg-rose-900/60">دون المستوى<br>(٠، ١)</th>
+                    <th class="p-2.5 bg-amber-800/60">متوسط<br>(٢، ٣)</th>
+                    <th class="p-2.5 bg-emerald-800/80">حقق المستوى<br>(٤، ٥، ٦)</th>
+                    <th class="p-2.5">المجموع</th>
+                    <th class="p-2.5 text-amber-300">نسبة التحقق</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white font-bold">
+                  <tr><td class="p-2 bg-slate-50">عمود ١</td><td class="text-rose-600">٨</td><td class="text-amber-600">٣</td><td class="text-emerald-700">٢٢</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٦٦.٧٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٢</td><td class="text-rose-600">٥</td><td class="text-amber-600">٧</td><td class="text-emerald-700">٢١</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٦٣.٦٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٣</td><td class="text-rose-600">٧</td><td class="text-amber-600">٥</td><td class="text-emerald-700">٢١</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٦٣.٦٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٤</td><td class="text-rose-600">٢</td><td class="text-amber-600">٧</td><td class="text-emerald-700">٢٤</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٧٢.٧٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٥</td><td class="text-rose-600">٤</td><td class="text-amber-600">٥</td><td class="text-emerald-700">٢٤</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٧٢.٧٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٦</td><td class="text-rose-600">٤</td><td class="text-amber-600">٦</td><td class="text-emerald-700">٢٣</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٦٩.٧٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٧</td><td class="text-rose-600">٠</td><td class="text-amber-600">١٠</td><td class="text-emerald-700">٢٣</td><td>٣٣</td><td class="font-black text-emeraldRoyal-950">٦٩.٧٪</td></tr>
+                  <tr class="bg-emerald-50/60"><td class="p-2">عمود ٨</td><td class="text-rose-600">٠</td><td class="text-amber-600">٣</td><td class="text-emerald-700 font-black">٣٠</td><td>٣٣</td><td class="font-black text-emerald-800">٩٠.٩٪</td></tr>
+                  <tr class="bg-emerald-50/60"><td class="p-2">عمود ٩</td><td class="text-rose-600">٠</td><td class="text-amber-600">٣</td><td class="text-emerald-700 font-black">٣٠</td><td>٣٣</td><td class="font-black text-emerald-800">٩٠.٩٪</td></tr>
+                  <tr class="bg-emerald-50/40"><td class="p-2">عمود ١٠</td><td class="text-rose-600">١</td><td class="text-amber-600">٣</td><td class="text-emerald-700 font-black">٢٩</td><td>٣٣</td><td class="font-black text-emerald-800">٨٧.٩٪</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- الرسم البياني لصف ٢/٤ -->
+            <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <h4 class="text-sm font-black text-center text-emeraldRoyal-950 mb-2">التوزيع التكراري لمستويات الطلاب — الصف ٢/٤</h4>
+              <div class="relative h-72 w-full">
+                <canvas id="hasadChart24"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- أبرز قراءات التحليل للصف ٢/٤ -->
+          <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-3 text-sm">
+            <h4 class="font-black text-emeraldRoyal-950 text-base flex items-center gap-2">
+              <i class="fa-solid fa-magnifying-glass-chart text-amber-600"></i>
+              <span>أبرز قراءات التحليل والطلاب الأكثر احتياجاً للدعم (الصف ٢/٤):</span>
+            </h4>
+            <ul class="space-y-2 text-slate-800 list-disc pr-5">
+              <li><strong>أعلى نسبة تحقق للمستوى (حقق المستوى):</strong> سُجلت في العمودين ٨ و٩ بنسبة <strong>٩٠.٩٪</strong> (٣٠ طالباً وطالبة في كل عمود)، يليهما العمود ١٠ بنسبة <strong>٨٧.٩٪</strong> (٢٩ طالباً وطالبة)، مع انعدام فئة «دون المستوى» تماماً في الأعمدة (٧، ٨، ٩).</li>
+              <li><strong>الأعمدة التي تحتاج إلى خطة علاجية:</strong> تتركز الحاجة للدعم الفردي في العمود ١ (٨ طلاب دون المستوى)، يليه العمود ٣ (٧ طلاب دون المستوى)، ثم العمود ٢ (٥ طلاب دون المستوى).</li>
+              <li><strong>الطلاب الأكثر احتياجاً للدعم في فئة (دون المستوى):</strong>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 mt-2">
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>ميثة (رقم ٢٧):</strong> سجلت (صفر) في الأعمدة ١، ٢، ٣، و٥، ودرجة (١) في العمود ٦.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>علي نادر (رقم ١٨):</strong> سجل (صفر) في الأعمدة ١، ٢، ٤، و٥، ودرجة (١) في العمود ٣.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>حود (رقم ٩):</strong> سجل (صفر) في الأعمدة ١، ٢، و٣.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>شهاب (رقم ١٤):</strong> سجل درجة (١) في الأعمدة ١، ٢، ٣، ٤، و١٠.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>حمزة (رقم ٨):</strong> سجل (صفر) في العمودين ١ و٣، ودرجة (١) في العمودين ٢ و٦.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>رزان (١١) وسالم (١٢):</strong> سجلا (صفر) في ١ و٣، مع (١) في ٥ (لرزان) و٢ و٦ (لسالم).</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- محتوى تبويب الصف ٢/٣ -->
+        <div id="tabContent23" class="hidden space-y-6">
+          <div class="bg-emeraldRoyal-50 border-r-4 border-emeraldRoyal-700 p-4 rounded-xl text-xs sm:text-sm text-emeraldRoyal-950">
+            <strong>ملاحظة المقياس (الصف ٢/٣ — ٣١ طالباً وطالبة):</strong> تم اعتماد الدرجات المكتوبة فوق القيم المشطوبة باعتبارها التعديل النهائي للدرجة، كما تم إدراج الدرجة (٢) ضمن فئة المتوسط؛ نظراً لورود الرقم (٤) بالخطأ في فئتي المتوسط وحقق المستوى في نص السؤال، وتغطية المقياس للدرجات من ٠ إلى ٦.
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- الجدول -->
+            <div class="lg:col-span-6 overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+              <table class="w-full text-xs sm:text-sm text-center">
+                <thead class="bg-emeraldRoyal-900 text-white">
+                  <tr>
+                    <th class="p-2.5">العمود</th>
+                    <th class="p-2.5 bg-rose-900/60">دون المستوى<br>(٠، ١)</th>
+                    <th class="p-2.5 bg-amber-800/60">متوسط<br>(٢، ٣)</th>
+                    <th class="p-2.5 bg-emerald-800/80">حقق المستوى<br>(٤، ٥، ٦)</th>
+                    <th class="p-2.5">المجموع</th>
+                    <th class="p-2.5 text-amber-300">نسبة التحقق</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white font-bold">
+                  <tr><td class="p-2 bg-slate-50">عمود ١</td><td class="text-rose-600">٥</td><td class="text-amber-600">٧</td><td class="text-emerald-700">١٩</td><td>٣١</td><td class="font-black text-emeraldRoyal-950">٦١.٣٪</td></tr>
+                  <tr class="bg-emerald-50/40"><td class="p-2">عمود ٢</td><td class="text-rose-600">٥</td><td class="text-amber-600">١</td><td class="text-emerald-700">٢٥</td><td>٣١</td><td class="font-black text-emerald-800">٨٠.٦٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٣</td><td class="text-rose-600">٤</td><td class="text-amber-600">٨</td><td class="text-emerald-700">١٩</td><td>٣١</td><td class="font-black text-emeraldRoyal-950">٦١.٣٪</td></tr>
+                  <tr class="bg-emerald-50/40"><td class="p-2">عمود ٤</td><td class="text-rose-600">٠</td><td class="text-amber-600">٦</td><td class="text-emerald-700">٢٥</td><td>٣١</td><td class="font-black text-emerald-800">٨٠.٦٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٥</td><td class="text-rose-600">٢</td><td class="text-amber-600">١٠</td><td class="text-emerald-700">١٩</td><td>٣١</td><td class="font-black text-emeraldRoyal-950">٦١.٣٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٦</td><td class="text-rose-600">٢</td><td class="text-amber-600">٨</td><td class="text-emerald-700">٢١</td><td>٣١</td><td class="font-black text-emeraldRoyal-950">٦٧.٧٪</td></tr>
+                  <tr class="bg-emerald-50/40"><td class="p-2">عمود ٧</td><td class="text-rose-600">٠</td><td class="text-amber-600">٦</td><td class="text-emerald-700">٢٥</td><td>٣١</td><td class="font-black text-emerald-800">٨٠.٦٪</td></tr>
+                  <tr class="bg-emerald-50/40"><td class="p-2">عمود ٨</td><td class="text-rose-600">٠</td><td class="text-amber-600">٦</td><td class="text-emerald-700">٢٥</td><td>٣١</td><td class="font-black text-emerald-800">٨٠.٦٪</td></tr>
+                  <tr><td class="p-2 bg-slate-50">عمود ٩</td><td class="text-rose-600">٠</td><td class="text-amber-600">١٠</td><td class="text-emerald-700">٢١</td><td>٣١</td><td class="font-black text-emeraldRoyal-950">٦٧.٧٪</td></tr>
+                  <tr class="bg-emerald-50/60"><td class="p-2">عمود ١٠</td><td class="text-rose-600">٠</td><td class="text-amber-600">٥</td><td class="text-emerald-700 font-black">٢٦</td><td>٣١</td><td class="font-black text-emerald-800">٨٣.٩٪</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- الرسم البياني لصف ٢/٣ -->
+            <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-xl p-4">
+              <h4 class="text-sm font-black text-center text-emeraldRoyal-950 mb-2">التوزيع التكراري لمستويات الطلاب — الصف ٢/٣</h4>
+              <div class="relative h-72 w-full">
+                <canvas id="hasadChart23"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- أبرز قراءات التحليل للصف ٢/٣ -->
+          <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-3 text-sm">
+            <h4 class="font-black text-emeraldRoyal-950 text-base flex items-center gap-2">
+              <i class="fa-solid fa-magnifying-glass-chart text-amber-600"></i>
+              <span>أبرز قراءات التحليل والطلاب الأكثر احتياجاً للدعم (الصف ٢/٣):</span>
+            </h4>
+            <ul class="space-y-2 text-slate-800 list-disc pr-5">
+              <li><strong>أعلى نسبة تحقق للمستوى (حقق المستوى):</strong> سُجلت في العمود ١٠ بنسبة <strong>٨٣.٩٪</strong> (٢٦ طالباً وطالبة)، يليه كل من الأعمدة ٢، ٤، ٧، ٨ بنسبة <strong>٨٠.٦٪</strong> (٢٥ طالباً وطالبة) لكل عمود، مع انعدام فئة «دون المستوى» تماماً في الأعمدة (٤، ٧، ٨، ٩، ١٠).</li>
+              <li><strong>الأعمدة التي تحتاج إلى خطة علاجية:</strong> تتركز الحاجة للدعم الفردي في العمودين ١ و٢ (٥ طلاب دون المستوى في كل منهما)، والعمود ٣ (٤ طلاب دون المستوى)، حيث تظهر في هذه الأعمدة درجات (صفر و١).</li>
+              <li><strong>الطلاب الأكثر احتياجاً للدعم في فئة (دون المستوى):</strong>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 mt-2">
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>عزان (رقم ٢٥):</strong> سجل (صفر) في الأعمدة ١ و٣، ودرجة (١) في العمودين ٢ و٥.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>تيمور (رقم ١١):</strong> سجل (صفر) في العمود ٢، ودرجة (١) في العمود ٥.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>تميم (رقم ١٠):</strong> سجل درجة (١) في العمود ١، و(صفر) في العمود ٢.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>آمنة (رقم ٤):</strong> سجلت درجة (١) في الأعمدة ٢، ٣، و٥.</div>
+                  <div class="bg-white p-2.5 rounded-lg border border-rose-200 text-xs"><strong>حميد (رقم ١٣):</strong> سجل (صفر) في العمود ١، ودرجة (١) في العمود ٣.</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- التوصيات العامة لمبادرة حصاد الأثر -->
+        <div class="bg-emeraldRoyal-950 text-white rounded-2xl p-6 border-t-4 border-amber-400">
+          <h4 class="font-black text-amber-300 text-base mb-3 flex items-center gap-2">
+            <i class="fa-solid fa-star"></i>
+            <span>التوصيات التربوية لمبادرة «حصاد الأثر»</span>
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-emerald-50">
+            <div class="bg-white/10 rounded-xl p-3 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-amber-400 mt-1"></i>
+              <span>الاستمرار في تطبيق المبادرة خلال الفصل القادم لما لها من أثر ملموس في زيادة دافعية الطلاب.</span>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-amber-400 mt-1"></i>
+              <span>إعطاء الطلاب ملاحظات سريعة بعد كل حصاد وتقديم التغذية الراجعة الفورية لمساعدتهم على التحسن.</span>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-amber-400 mt-1"></i>
+              <span>إشراك أولياء الأمور في متابعة تقدم أبنائهم لتعزيز الدعم في المنزل.</span>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-amber-400 mt-1"></i>
+              <span>استخدام نتائج الأنشطة لتحسين طرق التدريس وتعديل الخطة الدراسية حسب حاجة الطلاب.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           الاختبار البعدي وقياس أثر مبادرة «حصاد الأثر» (القياس القبلي والبعدي)
+      ==================================================================== -->
+      <div id="hasad-impact" class="space-y-8 pt-4">
+        <!-- ترويسة محور قياس الأثر -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-gradient-to-l from-emeraldRoyal-950 via-emeraldRoyal-900 to-emerald-800 text-white rounded-2xl p-5 sm:p-6 border-r-4 border-amber-400 shadow-lg">
+          <div class="space-y-1">
+            <span class="inline-flex items-center gap-1.5 bg-amber-400 text-emeraldRoyal-950 text-xs font-black px-3 py-1 rounded-full">
+              <i class="fa-solid fa-chart-line"></i>
+              المرحلة الختامية للمبادرة | التقويم البعدي وقياس الأثر
+            </span>
+            <h3 class="text-xl sm:text-2xl font-black text-white pt-1">قياس أثر مبادرة «حصاد الأثر» (الاختبار البعدي وتحليل النتائج)</h3>
+            <p class="text-xs sm:text-sm text-emerald-200 font-semibold">أداة القياس البعدي في مادة الرياضيات ومقارنة نسب التمكن قبل تطبيق المبادرة وبعدها</p>
+          </div>
+          <span class="inline-flex items-center gap-2 bg-white/10 border border-amber-400/40 text-amber-300 text-xs font-extrabold px-4 py-2 rounded-full self-start sm:self-center shrink-0">
+            <i class="fa-solid fa-award"></i>
+            الصف الثاني (٢/٣ و ٢/٤)
+          </span>
+        </div>
+
+        <!-- 1. ورقة الاختبار البعدي (التحصيلي) في مادة الرياضيات للصف الثاني -->
+        <div class="gold-gradient-border p-6 sm:p-8">
+          <div class="bg-gradient-to-l from-amber-600 via-amber-500 to-emeraldRoyal-900 text-white rounded-xl p-5 mb-6 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-center md:text-right">
+              <span class="inline-block bg-emeraldRoyal-950/70 text-amber-300 text-[11px] font-extrabold px-3 py-0.5 rounded-full mb-1">أداة قياس الأثر البعدية</span>
+              <h4 class="text-xl sm:text-2xl font-black text-white">الاختبار البعدي (التحصيلي) في مادة الرياضيات للصف الثاني</h4>
+              <p class="text-xs sm:text-sm text-amber-50 mt-1">أداة تقويمية لقياس أثر مبادرة «حصاد الأثر» في رفع مستوى التمكن من المهارات الرياضية السبع</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm font-bold">
+              <div class="bg-emeraldRoyal-950/50 border border-white/25 px-3.5 py-2 rounded-lg">
+                اسم الطالب: <span class="text-amber-300">......................</span>
+              </div>
+              <div class="bg-emeraldRoyal-950/50 border border-white/25 px-3.5 py-2 rounded-lg">
+                الصف: <span class="text-amber-300">............</span>
+              </div>
+              <div class="bg-emeraldRoyal-950 text-amber-300 px-4 py-2 rounded-lg font-black shadow border border-amber-400/50">
+                الدرجة الكلية: ١٠
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-emeraldRoyal-50 border-r-4 border-emeraldRoyal-700 px-4 py-2.5 rounded-lg text-sm font-extrabold text-emeraldRoyal-950 mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-circle-dot text-amber-600"></i>
+            <span>ظلل الشكل ( ◯ ) يمين الإجابة الصحيحة فيما يلي، وأجب عن الأسئلة المطلوبة:</span>
+          </div>
+
+          <!-- شبكة الأسئلة التسعة للاختبار البعدي -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- سؤال 1 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">١</span>
+                <span>ضعف العدد ٤ هو:</span>
+              </div>
+              <div class="grid grid-cols-4 gap-2 text-center font-bold text-sm pr-2">
+                <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full border-2 border-amber-600 inline-block"></span>
+                  <span>٤</span>
+                </label>
+                <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full border-2 border-amber-600 inline-block"></span>
+                  <span>٨</span>
+                </label>
+                <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full border-2 border-amber-600 inline-block"></span>
+                  <span>٧</span>
+                </label>
+                <label class="bg-white border border-slate-300 rounded-lg py-2 px-2 flex items-center justify-center gap-1.5">
+                  <span class="w-4 h-4 rounded-full border-2 border-amber-600 inline-block"></span>
+                  <span>٦</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- سؤال 2 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٢</span>
+                <span>أكتب عدداً فردياً أقل من ١٠:</span>
+              </div>
+              <div class="bg-white border border-dashed border-amber-500 rounded-lg p-3 text-center text-slate-400 font-bold">
+                ....................................................
+              </div>
+            </div>
+
+            <!-- سؤال 3 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٣</span>
+                <span>أكمل السلسلة العددية التالية:</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-2 bg-white border border-slate-200 rounded-lg p-3 font-black text-base text-emeraldRoyal-900">
+                <span class="bg-amber-100 px-3 py-1 rounded-md">١٩</span>
+                <span>،</span>
+                <span class="bg-amber-100 px-3 py-1 rounded-md">١٨</span>
+                <span>،</span>
+                <span class="border-b-2 border-emeraldRoyal-700 w-10 text-center text-emeraldRoyal-700">.....</span>
+                <span>،</span>
+                <span class="border-b-2 border-emeraldRoyal-700 w-10 text-center text-emeraldRoyal-700">.....</span>
+                <span>،</span>
+                <span class="bg-amber-100 px-3 py-1 rounded-md">١٥</span>
+                <span>،</span>
+                <span class="border-b-2 border-emeraldRoyal-700 w-10 text-center text-emeraldRoyal-700">.....</span>
+              </div>
+            </div>
+
+            <!-- سؤال 4 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٤</span>
+                <span>أكمل الجمل العددية التالية:</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-center font-black text-base">
+                <div class="bg-white border border-slate-200 rounded-lg p-2.5 flex items-center justify-center gap-2">
+                  <span>١ +</span>
+                  <span class="w-9 h-8 border-2 border-emeraldRoyal-600 rounded-md inline-block bg-emerald-50/50"></span>
+                  <span>= ١٠</span>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-lg p-2.5 flex items-center justify-center gap-2">
+                  <span>٥ +</span>
+                  <span class="w-9 h-8 border-2 border-emeraldRoyal-600 rounded-md inline-block bg-emerald-50/50"></span>
+                  <span>= ١٠</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- سؤال 5 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٥</span>
+                <span>حوط الأعداد الزوجية من بين الأعداد التالية:</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-around gap-2 bg-white border border-slate-200 rounded-lg p-3 font-black text-lg text-slate-800">
+                <span class="px-3 py-1 rounded-full">٥</span>
+                <span class="px-3 py-1 rounded-full">٦</span>
+                <span class="px-3 py-1 rounded-full">٨</span>
+                <span class="px-3 py-1 rounded-full">١٥</span>
+                <span class="px-3 py-1 rounded-full">١٨</span>
+                <span class="px-3 py-1 rounded-full">١٩</span>
+              </div>
+            </div>
+
+            <!-- سؤال 6 و 7 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition space-y-3">
+              <div class="flex items-center justify-between bg-white border border-slate-200 rounded-lg p-3">
+                <div class="font-extrabold text-emeraldRoyal-950 flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٦</span>
+                  <span>أوجد ناتج الجمع: <strong>٤ + ٣ + ٧ =</strong></span>
+                </div>
+                <span class="border-b-2 border-emeraldRoyal-700 w-16 text-center font-bold text-emeraldRoyal-700">.........</span>
+              </div>
+              <div class="flex items-center justify-between bg-white border border-slate-200 rounded-lg p-3">
+                <div class="font-extrabold text-emeraldRoyal-950 flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٧</span>
+                  <span>أوجد ناتج الطرح: <strong>٩ – ٥ =</strong></span>
+                </div>
+                <span class="border-b-2 border-emeraldRoyal-700 w-16 text-center font-bold text-emeraldRoyal-700">.........</span>
+              </div>
+            </div>
+
+            <!-- سؤال 8: الإطارات العشرية (Ten Frames = 14) -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٨</span>
+                  <span>ما العدد الذي تمثله الإطارات التي أمامك:</span>
+                </div>
+                <span class="border-b-2 border-emeraldRoyal-700 w-14 text-center font-bold text-emeraldRoyal-700">.......</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-4 bg-white border border-slate-200 rounded-lg p-3">
+                <!-- الإطار الأول: ١٠ دوائر مكتملة -->
+                <div class="grid grid-cols-5 border-2 border-emeraldRoyal-900 rounded overflow-hidden" title="إطار عشرة مكتمل">
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-emeraldRoyal-700"></span></div>
+                </div>
+                <!-- الإطار الثاني: ٤ دوائر (10 + 4 = 14) -->
+                <div class="grid grid-cols-5 border-2 border-emeraldRoyal-900 rounded overflow-hidden" title="٤ عناصر إضافية">
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                  <div class="w-7 h-7 border border-slate-400 flex items-center justify-center"><span class="w-4 h-4 rounded-full bg-amber-500"></span></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                  <div class="w-7 h-7 border border-slate-400"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- سؤال 9 -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 hover:border-amber-400 transition flex flex-col justify-between">
+              <div class="font-extrabold text-emeraldRoyal-950 mb-3 flex items-center gap-2">
+                <span class="w-7 h-7 rounded-lg bg-amber-600 text-white text-xs flex items-center justify-center">٩</span>
+                <span>أوجد ناتج الجمع: <strong>٢٠ + ٤ =</strong></span>
+              </div>
+              <div class="bg-white border border-dashed border-amber-500 rounded-lg p-3 text-center text-slate-400 font-bold">
+                ....................................................
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-dashed border-amber-400 text-center font-extrabold text-emeraldRoyal-900 text-sm">
+            <i class="fa-solid fa-sparkles text-amber-500 ml-1"></i>
+            انتهت الأسئلة — تمنياتنا لكم بالنجاح
+            <i class="fa-solid fa-sparkles text-amber-500 mr-1"></i>
+          </div>
+        </div>
+
+        <!-- 2. تقارير قياس الأثر وتحليل البيانات (مقارنة القياس القبلي والبعدي للصفين ٢/٣ و ٢/٤) -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 space-y-8">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-5">
+            <div>
+              <h4 class="text-xl sm:text-2xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+                <i class="fa-solid fa-scale-balanced text-amber-600"></i>
+                <span>تقارير قياس الأثر: مقارنة القياس القبلي والقياس البعدي للمهارات</span>
+              </h4>
+              <p class="text-sm text-slate-600 mt-1">تحليل تفصيلي لنسب التمكن ومقدار التحسن المحقق عبر المهارات الرياضية السبع في الصفين الثاني/ثالث والثاني/رابع</p>
+            </div>
+
+            <!-- أزرار التبديل بين الصفين في قياس الأثر -->
+            <div class="inline-flex bg-slate-100 p-1.5 rounded-xl border border-slate-200 self-start">
+              <button id="impactTabBtn23" onclick="switchImpactTab('23')" class="px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer">
+                الصف الثاني / ثالث (٣١)
+              </button>
+              <button id="impactTabBtn24" onclick="switchImpactTab('24')" class="px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer">
+                الصف الثاني / رابع (٣٣)
+              </button>
+            </div>
+          </div>
+
+          <!-- ==================== تبويب قياس الأثر: الصف الثاني / ثالث ==================== -->
+          <div id="impactContent23" class="space-y-6">
+            <!-- بطاقات المؤشرات السريعة للصف ٢/٣ -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
+                <span class="text-xs font-bold text-slate-500 block mb-1">متوسط القياس القبلي</span>
+                <span class="text-2xl sm:text-3xl font-black text-slate-700">٥٤.٩٪</span>
+              </div>
+              <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-center">
+                <span class="text-xs font-bold text-emerald-700 block mb-1">متوسط القياس البعدي</span>
+                <span class="text-2xl sm:text-3xl font-black text-emerald-800">٩٠.٨٪</span>
+              </div>
+              <div class="bg-gradient-to-br from-emeraldRoyal-900 to-emeraldRoyal-950 text-white rounded-2xl p-4 text-center shadow">
+                <span class="text-xs font-bold text-amber-200 block mb-1">متوسط التحسن المحقق</span>
+                <span class="text-2xl sm:text-3xl font-black text-amber-300">+٣٥.٩ نقطة</span>
+              </div>
+            </div>
+
+            <!-- الجدول + المخطط البياني للصف ٢/٣ -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-6 overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+                <table class="w-full text-xs sm:text-sm text-center">
+                  <thead class="bg-emeraldRoyal-900 text-white">
+                    <tr>
+                      <th class="p-3 text-right">المهارة</th>
+                      <th class="p-3">القياس القبلي</th>
+                      <th class="p-3">القياس البعدي</th>
+                      <th class="p-3 text-amber-300">مقدار التحسن</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 bg-white font-bold">
+                    <tr class="bg-emerald-50/50">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الضعف</td>
+                      <td>٨٣.٩٪</td>
+                      <td class="text-emerald-700 font-black">١٠٠.٠٪</td>
+                      <td class="text-emerald-800 font-black">+١٦.١ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الأعداد الزوجية والفردية</td>
+                      <td>٤١.٩٪</td>
+                      <td class="text-emerald-700 font-black">٨٣.٩٪</td>
+                      <td class="text-amber-700 font-black">+٤٢.٠ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">السلاسل العددية</td>
+                      <td>٤٥.٢٪</td>
+                      <td class="text-emerald-700 font-black">٩٣.٥٪</td>
+                      <td class="text-amber-700 font-black">+٤٨.٣ نقطة</td>
+                    </tr>
+                    <tr class="bg-amber-50/40">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الأزواج العددية</td>
+                      <td>٣٥.٥٪</td>
+                      <td class="text-emerald-700 font-black">٨٣.٩٪</td>
+                      <td class="text-amber-700 font-black">+٤٨.٤ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الجمع</td>
+                      <td>٥٨.١٪</td>
+                      <td class="text-emerald-700 font-black">٨٧.١٪</td>
+                      <td class="text-emerald-800 font-black">+٢٩.٠ نقطة</td>
+                    </tr>
+                    <tr class="bg-amber-50/40">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الطرح</td>
+                      <td>٤٨.٤٪</td>
+                      <td class="text-emerald-700 font-black">٩٦.٨٪</td>
+                      <td class="text-amber-700 font-black">+٤٨.٤ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">العد</td>
+                      <td>٧١.٠٪</td>
+                      <td class="text-emerald-700 font-black">٩٠.٣٪</td>
+                      <td class="text-emerald-800 font-black">+١٩.٣ نقطة</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                <h5 class="text-sm font-black text-center text-emeraldRoyal-950 mb-2">مقارنة القياس القبلي والبعدي — الصف الثاني / ثالث</h5>
+                <div class="relative h-72 w-full">
+                  <canvas id="impactChart23"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <!-- القراءة التحليلية والتوصيات للصف ٢/٣ -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+              <div class="bg-emeraldRoyal-50/80 border border-emeraldRoyal-200 rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm">
+                <h5 class="font-black text-emeraldRoyal-950 text-base flex items-center gap-2">
+                  <i class="fa-solid fa-magnifying-glass-chart text-emerald-700"></i>
+                  <span>ملخص النتائج — الصف الثاني / ثالث</span>
+                </h5>
+                <ul class="space-y-1.5 text-slate-800 list-disc pr-5">
+                  <li>أظهرت النتائج تحسناً شاملاً في جميع المهارات السبع بين القياسين القبلي والبعدي.</li>
+                  <li>ارتفع متوسط نسب التمكن من <strong>٥٤.٩٪</strong> قبلياً إلى <strong>٩٠.٨٪</strong> بعدياً بارتفاع قدره <strong>٣٥.٩ نقطة مئوية</strong>.</li>
+                  <li><strong>أعلى نتيجة بعدية:</strong> مهارة الضعف بنسبة تمكن كاملة (<strong>١٠٠٪</strong>)، تليها الطرح (<strong>٩٦.٨٪</strong>) والسلاسل العددية (<strong>٩٣.٥٪</strong>).</li>
+                  <li><strong>أكبر مقدار تحسن:</strong> الأزواج العددية والطرح بواقع <strong>+٤٨.٤ نقطة مئوية</strong> لكل منهما.</li>
+                </ul>
+              </div>
+
+              <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm">
+                <h5 class="font-black text-amber-950 text-base flex items-center gap-2">
+                  <i class="fa-solid fa-lightbulb text-amber-600"></i>
+                  <span>التوصيات التربوية — الصف الثاني / ثالث</span>
+                </h5>
+                <ul class="space-y-1.5 text-slate-800 list-disc pr-5">
+                  <li>مواصلة أنشطة الإثراء للمحافظة على مستوى التمكن الكامل في مهارة الضعف.</li>
+                  <li>تقديم تدريبات قصيرة ومتدرجة في الأزواج العددية والأعداد الزوجية والفردية.</li>
+                  <li>تعزيز مهارات الطرح والسلاسل العددية بمسائل متنوعة وتطبيقات حياتية.</li>
+                  <li>متابعة الطلبة الذين لم يصلوا إلى التمكن الكامل من خلال تقويمات تكوينية دورية.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="bg-slate-100 border-r-4 border-slate-400 px-4 py-2.5 rounded-lg text-xs text-slate-600">
+              <strong>ملاحظة منهجية:</strong> متوسط النسب محسوب بمتوسط نسب المهارات السبع بالتساوي، وليس كنسبة مجمعة لعدد الطلبة.
+            </div>
+          </div>
+
+          <!-- ==================== تبويب قياس الأثر: الصف الثاني / رابع ==================== -->
+          <div id="impactContent24" class="hidden space-y-6">
+            <!-- بطاقات المؤشرات السريعة للصف ٢/٤ -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
+                <span class="text-xs font-bold text-slate-500 block mb-1">متوسط القياس القبلي</span>
+                <span class="text-2xl sm:text-3xl font-black text-slate-700">٤٨.٥٪</span>
+              </div>
+              <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-center">
+                <span class="text-xs font-bold text-emerald-700 block mb-1">متوسط القياس البعدي</span>
+                <span class="text-2xl sm:text-3xl font-black text-emerald-800">٨٥.٧٪</span>
+              </div>
+              <div class="bg-gradient-to-br from-amber-600 to-amber-700 text-white rounded-2xl p-4 text-center shadow">
+                <span class="text-xs font-bold text-amber-100 block mb-1">متوسط التحسن المحقق</span>
+                <span class="text-2xl sm:text-3xl font-black text-white">+٣٧.٢ نقطة</span>
+              </div>
+            </div>
+
+            <!-- الجدول + المخطط البياني للصف ٢/٤ -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+              <div class="lg:col-span-6 overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+                <table class="w-full text-xs sm:text-sm text-center">
+                  <thead class="bg-emeraldRoyal-900 text-white">
+                    <tr>
+                      <th class="p-3 text-right">المهارة</th>
+                      <th class="p-3">القياس القبلي</th>
+                      <th class="p-3">القياس البعدي</th>
+                      <th class="p-3 text-amber-300">مقدار التحسن</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 bg-white font-bold">
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الضعف</td>
+                      <td>٦٩.٧٪</td>
+                      <td class="text-emerald-700 font-black">٨٤.٨٪</td>
+                      <td class="text-emerald-800 font-black">+١٥.١ نقطة</td>
+                    </tr>
+                    <tr class="bg-amber-50/40">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الأعداد الزوجية والفردية</td>
+                      <td>٣٩.٤٪</td>
+                      <td class="text-emerald-700 font-black">٨١.٨٪</td>
+                      <td class="text-amber-700 font-black">+٤٢.٤ نقطة</td>
+                    </tr>
+                    <tr class="bg-emerald-50/50">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">السلاسل العددية</td>
+                      <td>٣٩.٤٪</td>
+                      <td class="text-emerald-700 font-black">٩٠.٩٪</td>
+                      <td class="text-amber-700 font-black">+٥١.٥ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الأزواج العددية</td>
+                      <td>٤٨.٥٪</td>
+                      <td class="text-emerald-700 font-black">٨٤.٨٪</td>
+                      <td class="text-emerald-800 font-black">+٣٦.٣ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الجمع</td>
+                      <td>٤٨.٥٪</td>
+                      <td class="text-emerald-700 font-black">٨١.٨٪</td>
+                      <td class="text-emerald-800 font-black">+٣٣.٣ نقطة</td>
+                    </tr>
+                    <tr class="bg-amber-50/40">
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">الطرح</td>
+                      <td>٣٩.٤٪</td>
+                      <td class="text-emerald-700 font-black">٨٧.٩٪</td>
+                      <td class="text-amber-700 font-black">+٤٨.٥ نقطة</td>
+                    </tr>
+                    <tr>
+                      <td class="p-2.5 text-right font-black text-emeraldRoyal-950">العد</td>
+                      <td>٥٤.٥٪</td>
+                      <td class="text-emerald-700 font-black">٨٧.٩٪</td>
+                      <td class="text-emerald-800 font-black">+٣٣.٤ نقطة</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-xl p-4">
+                <h5 class="text-sm font-black text-center text-emeraldRoyal-950 mb-2">مقارنة القياس القبلي والبعدي — الصف الثاني / رابع</h5>
+                <div class="relative h-72 w-full">
+                  <canvas id="impactChart24"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <!-- القراءة التحليلية والتوصيات للصف ٢/٤ -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+              <div class="bg-emeraldRoyal-50/80 border border-emeraldRoyal-200 rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm">
+                <h5 class="font-black text-emeraldRoyal-950 text-base flex items-center gap-2">
+                  <i class="fa-solid fa-magnifying-glass-chart text-emerald-700"></i>
+                  <span>ملخص النتائج وأبرز جوانب التحسن — الصف الثاني / رابع</span>
+                </h5>
+                <ul class="space-y-1.5 text-slate-800 list-disc pr-5">
+                  <li>ارتفع متوسط نسب الإجابات الصحيحة من <strong>٤٨.٥٪</strong> قبلياً إلى <strong>٨٥.٧٪</strong> بعدياً بمتوسط تحسن بلغ <strong>٣٧.٢ نقطة مئوية</strong>.</li>
+                  <li><strong>أعلى نسبة بعدية:</strong> مهارة السلاسل العددية بنسبة <strong>٩٠.٩٪</strong>، وبأعلى مقدار تحسن بلغ <strong>+٥١.٥ نقطة مئوية</strong>.</li>
+                  <li>تلتها مهارة الطرح بتحسن قدره <strong>+٤٨.٥ نقطة</strong>، ثم الأعداد الزوجية والفردية بمقدار <strong>+٤٢.٤ نقطة</strong>.</li>
+                  <li>أقل مقدار للتحسن كان في مهارة الضعف وبلغ <strong>+١٥.١ نقطة مئوية</strong> نظراً لارتفاع مستواها القبلي أساساً (٦٩.٧٪).</li>
+                </ul>
+              </div>
+
+              <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-2.5 text-xs sm:text-sm">
+                <h5 class="font-black text-amber-950 text-base flex items-center gap-2">
+                  <i class="fa-solid fa-lightbulb text-amber-600"></i>
+                  <span>التوصيات والإجراءات المقترحة — الصف الثاني / رابع</span>
+                </h5>
+                <ul class="space-y-1.5 text-slate-800 list-disc pr-5">
+                  <li>مواصلة الأنشطة العلاجية والإثرائية وفق مستويات الطلبة.</li>
+                  <li>تكثيف التدريبات التطبيقية في مهارات الجمع والأعداد الزوجية والفردية.</li>
+                  <li>توظيف الألعاب التعليمية والوسائل المحسوسة والتعلم التعاوني.</li>
+                  <li>متابعة الطلبة الذين لم يصلوا إلى مستوى التمكن المستهدف وتنفيذ تقويمات قصيرة دورية.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="bg-slate-100 border-r-4 border-slate-400 px-4 py-2.5 rounded-lg text-xs text-slate-600">
+              <strong>ملاحظة إحصائية:</strong> متوسط النسب هو متوسط حسابي غير موزون للمهارات السبع ولا يمثل بالضرورة نسبة التحسن لكل طالب على حدة.
+            </div>
+          </div>
+
+          <!-- الخلاصة الختامية لقياس الأثر -->
+          <div class="bg-gradient-to-l from-emeraldRoyal-950 via-emeraldRoyal-900 to-emerald-950 text-white rounded-2xl p-5 sm:p-6 border-t-4 border-amber-400 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="space-y-1">
+              <span class="text-xs font-extrabold text-amber-300 block"><i class="fa-solid fa-award ml-1"></i> الخلاصة العامة لقياس أثر مبادرة «حصاد الأثر»</span>
+              <p class="text-xs sm:text-sm text-emerald-50 leading-relaxed">
+                تؤكد نتائج القياس القبلي والبعدي الأثر الملموس لمبادرة «حصاد الأثر» في رفع متوسط التمكن لدى طلبة الصف الثاني؛ حيث ارتفع المتوسط في صف <strong>٢/٣ بمقدار ٣٥.٩ نقطة</strong> ليصل إلى <strong>٩٠.٨٪</strong>، وفي صف <strong>٢/٤ بمقدار ٣٧.٢ نقطة</strong> ليصل إلى <strong>٨٥.٧٪</strong>، مما يبرهن على فاعلية التقويم الأسبوعي المستمر والتغذية الراجعة الفورية.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =====================================================================
+         القسم الثالث: مبادرة «بسلوكي أرتقي»
+    ====================================================================== -->
+    <section id="sulooki" class="section-reveal space-y-8">
+      <!-- عنوان القسم -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-amber-500/40 pb-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-purple-800 to-emeraldRoyal-950 text-amber-300 flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-medal"></i>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-amber-700 tracking-wide">المبادرة السلوكية والقيمية</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-950">مبادرة «بسلوكي أرتقي»</h2>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-2 bg-purple-100 text-purple-950 text-xs font-extrabold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-sparkles text-amber-600"></i>
+          سلوك إيجابي .. لمستقبل أجمل
+        </span>
+      </div>
+
+      <!-- البوستر التعريفي للمبادرة السلوكية -->
+      <div class="rounded-3xl bg-gradient-to-br from-purple-950 via-emeraldRoyal-950 to-emeraldRoyal-900 text-white p-6 sm:p-8 shadow-2xl border-2 border-amber-400/50">
+        <div class="text-center max-w-3xl mx-auto space-y-3">
+          <span class="inline-block bg-amber-400 text-emeraldRoyal-950 text-xs font-black px-4 py-1 rounded-full">
+            مدرسة شواطئ المعرفة
+          </span>
+          <h3 class="text-3xl sm:text-4xl font-black text-amber-300">مبادرة بسلوكي أرتقي</h3>
+          <p class="text-base sm:text-lg font-bold text-emerald-100">«سلوك صغير .. ارتقاء كبير | معاً .. سلوك صغير .. ارتقاء كبير»</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 my-7">
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4">
+            <span class="text-xs font-extrabold text-amber-300 block mb-1"><i class="fa-solid fa-layer-group ml-1"></i> المحور الاستراتيجي</span>
+            <p class="text-sm font-semibold text-white">مشروع يهتم بتعديل السلوكيات وتحسين البيئة المدرسية.</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4">
+            <span class="text-xs font-extrabold text-amber-300 block mb-1"><i class="fa-solid fa-bullseye ml-1"></i> الهدف الاستراتيجي</span>
+            <p class="text-sm font-semibold text-white">الارتقاء بسلوكيات الطلبة وتنمية القيم والمهارات الاجتماعية.</p>
+          </div>
+          <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4">
+            <span class="text-xs font-extrabold text-amber-300 block mb-1"><i class="fa-solid fa-children ml-1"></i> الفئة المستهدفة</span>
+            <p class="text-sm font-semibold text-white">طلاب الصف الثاني الأساسي بالمدرسة.</p>
+          </div>
+        </div>
+
+        <!-- السلوكيات الأربعة المستهدفة -->
+        <div class="bg-white/95 text-slate-900 rounded-2xl p-5">
+          <h4 class="font-black text-emeraldRoyal-950 text-center text-base mb-4">السلوكيات الأربعة المستهدفة في المبادرة</h4>
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-center">
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-3.5">
+              <i class="fa-solid fa-handshake text-blue-600 text-2xl mb-1.5"></i>
+              <span class="font-extrabold text-sm text-blue-950 block">١- الاحترام والأدب</span>
+            </div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5">
+              <i class="fa-solid fa-broom text-emerald-600 text-2xl mb-1.5"></i>
+              <span class="font-extrabold text-sm text-emerald-950 block">٢- المحافظة على النظافة</span>
+            </div>
+            <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5">
+              <i class="fa-solid fa-hands-holding-circle text-amber-600 text-2xl mb-1.5"></i>
+              <span class="font-extrabold text-sm text-amber-950 block">٣- التعاون مع الآخرين</span>
+            </div>
+            <div class="bg-purple-50 border border-purple-200 rounded-xl p-3.5">
+              <i class="fa-solid fa-list-check text-purple-600 text-2xl mb-1.5"></i>
+              <span class="font-extrabold text-sm text-purple-950 block">٤- الالتزام والنظام</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- بطاقة سباق النجوم التفاعلية (20 نجمة) -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 border-2 border-purple-300 bg-gradient-to-b from-purple-50/80 to-white">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+          <div>
+            <span class="bg-purple-800 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">بطاقة تحفيز تفاعلية</span>
+            <h3 class="text-xl sm:text-2xl font-black text-purple-950 mt-2">بطاقة سباق النجوم — من يكمل النجوم أولاً يفوز أولاً</h3>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">اجمع ٢٠ نجمة لتفوز (كل سلوك إيجابي = نجمة) — <strong>انقري على النجوم لمحاكاة تكريم الطالب!</strong></p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="bg-purple-900 text-white px-4 py-2 rounded-xl text-center shadow">
+              <span class="text-xs text-purple-200 block">النجوم المكتسبة</span>
+              <span id="starCounter" class="text-xl font-black text-amber-300">٠ / ٢٠</span>
+            </div>
+            <button onclick="resetStars()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-extrabold px-3 py-2.5 rounded-xl transition cursor-pointer">
+              <i class="fa-solid fa-rotate-right ml-1"></i> تصفير
+            </button>
+          </div>
+        </div>
+
+        <!-- شبكة الـ ٢٠ نجمة -->
+        <div id="starsGrid" class="grid grid-cols-5 sm:grid-cols-10 gap-2.5 sm:gap-3 my-6">
+          <!-- يتم توليد النجوم ١ إلى ٢٠ عبر الجافاسكربت -->
+        </div>
+
+        <!-- رسالة التهنئة عند إكمال 20 نجمة -->
+        <div id="starVictoryBanner" class="hidden bg-gradient-to-l from-amber-400 via-amber-500 to-amber-600 text-emeraldRoyal-950 font-black text-center p-4 rounded-2xl shadow-lg mb-4 animate-bounce">
+          <i class="fa-solid fa-trophy text-xl ml-2"></i>
+          مبروك أكملت ٢٠ نجمة! بطل الأخلاق الحميدة والسلوك الإيجابي!
+          <i class="fa-solid fa-trophy text-xl mr-2"></i>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm font-extrabold text-emeraldRoyal-900 bg-emerald-50 border border-emerald-200 rounded-xl p-3">
+          <span><i class="fa-solid fa-star text-amber-500 ml-1"></i> الالتزام مع الآخرين = نجمة</span>
+          <span class="text-slate-300">|</span>
+          <span><i class="fa-solid fa-star text-amber-500 ml-1"></i> المحافظة على النظافة = نجمة</span>
+        </div>
+      </div>
+
+      <!-- تقرير قياس أثر مبادرة بسلوكي أرتقي (الصفين ٢/٣ و ٢/٤) -->
+      <div class="gold-gradient-border p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+          <div>
+            <h3 class="text-xl sm:text-2xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-chart-simple text-purple-700"></i>
+              <span>تقرير قياس أثر مبادرة «بسلوكي أرتقي»</span>
+            </h3>
+            <p class="text-sm text-slate-600 mt-1">مقارنة نسب التحسن السلوكي في صف ثاني/٣ (٣١ طالباً) وصف ثاني/٤ (٣٣ طالباً)</p>
+          </div>
+        </div>
+
+        <!-- الرسم البياني المقارن للمبادرة السلوكية -->
+        <div class="relative h-72 w-full">
+          <canvas id="sulookiChart"></canvas>
+        </div>
+
+        <!-- بطاقتا التحليل والاستنتاج لكل صف -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-2">
+          <!-- بطاقة الصف الثاني / ٣ -->
+          <div class="bg-emeraldRoyal-50/70 border border-emeraldRoyal-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-emerald-200 pb-3">
+              <h4 class="font-black text-emeraldRoyal-950 text-base">الصف: الثاني / ٣ (٣١ طالباً)</h4>
+              <span class="bg-emeraldRoyal-800 text-amber-300 text-xs font-extrabold px-3 py-1 rounded-full">نسب التحسن</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs font-bold">
+              <div class="bg-white p-2 rounded-lg border border-emerald-200">الاحترام<span class="block text-base font-black text-emerald-700">٩٥٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-emerald-200">النظافة<span class="block text-base font-black text-teal-700">٩٠٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-amber-200">التعاون<span class="block text-base font-black text-amber-600">٦٠٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-purple-200">الالتزام<span class="block text-base font-black text-purple-700">٨٥٪</span></div>
+            </div>
+            <div class="text-xs sm:text-sm space-y-1.5 text-slate-700">
+              <p><strong class="text-emeraldRoyal-900">التحليل:</strong> تحسن كبير في الاحترام والنظافة، تحسن ملحوظ في الالتزام والنظام، وتحسن التعاون وصل إلى ٦٠٪.</p>
+              <p><strong class="text-emeraldRoyal-900">الاستنتاج:</strong> حققت المبادرة أهدافها بدرجة كبيرة، وقلت السلوكيات السلبية وزاد السلوك الإيجابي التلقائي.</p>
+            </div>
+          </div>
+
+          <!-- بطاقة الصف الثاني / ٤ -->
+          <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-amber-200 pb-3">
+              <h4 class="font-black text-emeraldRoyal-950 text-base">الصف: الثاني / ٤ (٣٣ طالباً)</h4>
+              <span class="bg-amber-600 text-white text-xs font-extrabold px-3 py-1 rounded-full">نسب التحسن</span>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs font-bold">
+              <div class="bg-white p-2 rounded-lg border border-emerald-200">الاحترام<span class="block text-base font-black text-emerald-700">٩٢٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-emerald-200">النظافة<span class="block text-base font-black text-teal-700">٨٨٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-amber-200">التعاون<span class="block text-base font-black text-amber-600">٦٨٪</span></div>
+              <div class="bg-white p-2 rounded-lg border border-purple-200">الالتزام<span class="block text-base font-black text-purple-700">٨٢٪</span></div>
+            </div>
+            <div class="text-xs sm:text-sm space-y-1.5 text-slate-700">
+              <p><strong class="text-amber-900">التحليل:</strong> تحسن كبير في الاحترام والنظافة، تحسن ملحوظ في الالتزام والنظام، وتحسن التعاون وصل إلى ٦٨٪.</p>
+              <p><strong class="text-amber-900">الاستنتاج:</strong> حققت المبادرة أهدافها بدرجة كبيرة، وقلت السلوكيات السلبية وزاد السلوك الإيجابي التلقائي.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- التوصيات المشتركة -->
+        <div class="bg-purple-950 text-white rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="font-black text-amber-300 text-sm sm:text-base shrink-0">
+            <i class="fa-solid fa-lightbulb ml-1"></i> توصيات المبادرة:
+          </div>
+          <div class="flex flex-wrap gap-2 text-xs font-bold">
+            <span class="bg-white/15 px-3 py-1.5 rounded-lg">• الاستمرار في لوحة النجوم وسلوك الأسبوع</span>
+            <span class="bg-white/15 px-3 py-1.5 rounded-lg">• أنشطة جماعية لتعزيز التعاون</span>
+            <span class="bg-white/15 px-3 py-1.5 rounded-lg">• إشراك أولياء الأمور</span>
+            <span class="bg-white/15 px-3 py-1.5 rounded-lg">• تفعيل الطالب القدوة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         القسم الرابع: التواصل مع أولياء الأمور والتقرير التحليلي للاستبيان
+    ====================================================================== -->
+    <section id="parent-survey" class="section-reveal space-y-8">
+      <!-- عنوان القسم -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-amber-500/40 pb-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emeraldRoyal-800 to-emeraldRoyal-950 text-amber-400 flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-people-roof"></i>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-amber-700 tracking-wide">الشراكة المجتمعية والأسرة</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-950">استبيان آراء أولياء الأمور والتقرير التحليلي</h2>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-2 bg-amber-100 text-amber-950 text-xs font-extrabold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-calendar-days text-amber-600"></i>
+          قياس أثر مبادرتي «بسلوكي أرتقي» و«حصاد الأثر» • ديسمبر ٢٠٢٦م
+        </span>
+      </div>
+
+      <!-- البطاقة المميزة لاستمارة آراء أولياء الأمور والباركود -->
+      <div class="glass-card rounded-3xl p-6 sm:p-8 border-2 border-amber-400/60 bg-gradient-to-l from-amber-50/80 via-white to-emeraldRoyal-50/60 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-3 text-center md:text-right flex-1">
+          <span class="inline-flex items-center gap-1.5 bg-amber-500 text-emeraldRoyal-950 text-xs font-black px-3.5 py-1 rounded-full">
+            <i class="fa-solid fa-qrcode"></i>
+            الاستبانة الرقمية المعتمدة
+          </span>
+          <h3 class="text-xl sm:text-2xl font-black text-emeraldRoyal-950">استمارة آراء أولياء الأمور في المبادرات</h3>
+          <p class="text-sm text-slate-600 max-w-2xl leading-relaxed">
+            استبانة رقمية تتيح لأولياء الأمور الكرام إبداء آرائهم وملاحظاتهم حول أثر مبادرتي «حصاد الأثر» و«بسلوكي أرتقي» في رفع المستوى التحصيلي والسلوكي لأبنائهم الطلبة.
+          </p>
+          <!-- أداة تحديث رابط الاستمارة مباشرة -->
+          <div class="pt-2 no-print max-w-xl">
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="qrInput-parent" type="url" dir="ltr" value="https://forms.cloud.microsoft/r/zgxgMHF7PU?origin=lprLink" placeholder="أدخلي رابط استمارة أولياء الأمور هنا..."
+                class="flex-1 text-xs sm:text-sm px-3.5 py-2 rounded-xl border border-amber-400 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-emeraldRoyal-600" />
+              <button type="button" onclick="copyQrLink('parent')"
+                class="bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-400 text-xs font-black px-3.5 py-2 rounded-xl transition flex items-center justify-center gap-1.5 cursor-pointer shrink-0" title="نسخ الرابط">
+                <i class="fa-regular fa-copy"></i>
+                <span>نسخ</span>
+              </button>
+              <button type="button" onclick="updateQrCode('parent')"
+                class="bg-emeraldRoyal-900 hover:bg-emeraldRoyal-800 text-amber-300 text-xs font-black px-4 py-2 rounded-xl shadow transition flex items-center justify-center gap-1.5 cursor-pointer shrink-0">
+                <i class="fa-solid fa-rotate"></i>
+                <span>توليد الباركود</span>
+              </button>
+              <a href="https://forms.cloud.microsoft/r/zgxgMHF7PU?origin=lprLink" target="_blank" rel="noopener noreferrer"
+                class="bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-black px-3.5 py-2 rounded-xl shadow transition flex items-center justify-center gap-1.5 shrink-0">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>فتح</span>
+              </a>
+            </div>
+            <p id="qrStatus-parent" class="text-[11px] text-emerald-700 font-bold mt-1.5">الرابط مفعل وجاهز للمسح</p>
+          </div>
+        </div>
+
+        <!-- بطاقة الباركود -->
+        <div class="bg-white border-2 border-emeraldRoyal-800 rounded-2xl p-4 text-center shadow-lg shrink-0">
+          <div id="qrcode-parent" class="w-32 h-32 mx-auto flex items-center justify-center bg-white p-1 rounded-lg"></div>
+          <span class="block mt-2 text-xs font-black text-emeraldRoyal-900 bg-amber-100 px-3 py-1 rounded-full">امسح الرمز للمشاركة</span>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           التقرير التحليلي لاستبيان آراء أولياء الأمور (ديسمبر ٢٠٢٦م)
+      ==================================================================== -->
+      <div class="space-y-8 pt-2">
+        <!-- ترويسة التقرير التحليلي -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-emeraldRoyal-950 text-white rounded-2xl p-5 sm:p-6 border-r-4 border-amber-400 shadow-lg">
+          <div class="space-y-1">
+            <span class="inline-flex items-center gap-1.5 bg-amber-400 text-emeraldRoyal-950 text-xs font-black px-3 py-1 rounded-full">
+              <i class="fa-solid fa-file-contract"></i>
+              تقرير تربوي تحليلي | استبيان أولياء الأمور
+            </span>
+            <h3 class="text-xl sm:text-2xl font-black text-white pt-1">التقرير التحليلي لاستبيان آراء أولياء الأمور</h3>
+            <p class="text-xs sm:text-sm text-emerald-200 font-semibold">قياس أثر مبادرتي «بسلوكي أرتقي» و«حصاد الأثر»</p>
+          </div>
+          <span class="inline-flex items-center gap-2 bg-white/10 border border-amber-400/40 text-amber-300 text-xs font-extrabold px-4 py-2 rounded-full self-start sm:self-center shrink-0">
+            <i class="fa-solid fa-calendar-days"></i>
+            ديسمبر ٢٠٢٦م
+          </span>
+        </div>
+
+        <!-- لوحة المؤشرات الرئيسة (4 بطاقات KPI) -->
+        <div class="gold-gradient-border p-6 sm:p-8 space-y-6">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-gauge-high text-amber-600"></i>
+              <span>لوحة المؤشرات الرئيسة</span>
+            </h4>
+            <span class="text-xs font-bold text-slate-500">نتائج الاستبيان المعتمد</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="bg-gradient-to-br from-emeraldRoyal-900 to-emeraldRoyal-950 text-white rounded-2xl p-5 text-center shadow-md border-b-4 border-amber-400">
+              <span class="text-xs font-bold text-emerald-200 block mb-1">عدد المشاركين</span>
+              <span class="text-3xl sm:text-4xl font-black text-amber-300 block">٢٢</span>
+              <span class="text-[11px] text-emerald-100 mt-1 block">ولي أمر مشارك</span>
+            </div>
+
+            <div class="bg-gradient-to-br from-blue-900 to-slate-900 text-white rounded-2xl p-5 text-center shadow-md border-b-4 border-sky-400">
+              <span class="text-xs font-bold text-sky-200 block mb-1">متوسط «بسلوكي أرتقي»</span>
+              <span class="text-3xl sm:text-4xl font-black text-white block" dir="ltr">4.71 / 5</span>
+              <span class="text-[11px] text-sky-200 mt-1 block">تقييم مرتفع جداً</span>
+            </div>
+
+            <div class="bg-gradient-to-br from-amber-600 to-amber-700 text-white rounded-2xl p-5 text-center shadow-md border-b-4 border-emeraldRoyal-900">
+              <span class="text-xs font-bold text-amber-100 block mb-1">متوسط «حصاد الأثر»</span>
+              <span class="text-3xl sm:text-4xl font-black text-white block" dir="ltr">4.55 / 5</span>
+              <span class="text-[11px] text-amber-100 mt-1 block">تقييم مرتفع جداً</span>
+            </div>
+
+            <div class="bg-gradient-to-br from-emerald-700 to-teal-800 text-white rounded-2xl p-5 text-center shadow-md border-b-4 border-amber-300">
+              <span class="text-xs font-bold text-emerald-100 block mb-1">تأييد الاستمرار</span>
+              <span class="text-3xl sm:text-4xl font-black text-amber-300 block">١٠٠٪</span>
+              <span class="text-[11px] text-emerald-100 mt-1 block">إجماع كامل للمشاركين</span>
+            </div>
+          </div>
+
+          <!-- الملخص التنفيذي والقراءة التربوية -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start pt-2">
+            <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-5 space-y-3">
+              <h5 class="font-black text-emeraldRoyal-950 text-base flex items-center gap-2">
+                <i class="fa-solid fa-file-lines text-amber-600"></i>
+                <span>الملخص التنفيذي</span>
+              </h5>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                شارك في الاستبيان <strong>٢٢</strong> من أولياء الأمور. وأظهرت النتائج اتجاهاً إيجابياً واضحاً نحو المبادرتين؛ إذ بلغ متوسط تقييم «بسلوكي أرتقي» <strong>٤.٧١ من ٥</strong>، ومتوسط تقييم «حصاد الأثر» <strong>٤.٥٥ من ٥</strong>. كما أيد جميع المشاركين استمرار المبادرتين خلال الفصل الدراسي القادم.
+              </p>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                وتشير الملاحظات المفتوحة إلى تقدير أولياء الأمور للجهود المدرسية، مع مقترحات عملية تتعلق بتوسيع التحفيز، وتعزيز الثقة بالنفس، وتنمية مهارات حل المشكلات والعمل الجماعي.
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 overflow-x-auto rounded-2xl border border-slate-200">
+              <table class="w-full text-sm text-right">
+                <thead class="bg-emeraldRoyal-900 text-white">
+                  <tr>
+                    <th class="p-3.5 w-1/3">المؤشر</th>
+                    <th class="p-3.5 w-2/3">القراءة التربوية</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/60">مستوى رضا مرتفع</td>
+                    <td class="p-3.5 leading-relaxed">التقييمات الإيجابية (٤ و٥) بلغت <strong>٩٠.٥٪</strong> لمبادرة «بسلوكي أرتقي»، و<strong>٨٦.٤٪</strong> لمبادرة «حصاد الأثر».</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/60">دعم الاستمرارية</td>
+                    <td class="p-3.5 leading-relaxed">جميع المشاركين أيدوا استمرار المبادرتين في الفصل القادم (بنسبة ١٠٠٪).</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/60">فرص تطوير واضحة</td>
+                    <td class="p-3.5 leading-relaxed">توسيع فرص التحفيز، وتعميق أثر المبادرات، وإبراز الشواهد التي توضح تقدم الطلبة.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- الرسالة الرئيسة -->
+          <div class="bg-gradient-to-l from-emeraldRoyal-900 via-emeraldRoyal-800 to-emeraldRoyal-950 text-white rounded-2xl p-5 border-r-4 border-amber-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-quote-right"></i>
+              </div>
+              <div>
+                <span class="text-xs font-extrabold text-amber-300 block">ماذا تخبرنا النتائج؟ — الرسالة الرئيسة</span>
+                <p class="text-sm sm:text-base font-black text-white mt-0.5">
+                  من التحفيز إلى الأثر ... مبادرات تصنع السلوك، وتنمّي المهارة، وتعزز الشراكة بين المدرسة والأسرة.
+                </p>
+              </div>
+            </div>
+            <span class="text-xs font-bold text-emerald-200 shrink-0">ديسمبر ٢٠٢٦م</span>
+          </div>
+        </div>
+
+        <!-- أولاً: التحليل الكمي وقراءة المؤشرات + ثانياً: مؤشر تأييد الاستمرار -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 space-y-8">
+          <div>
+            <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 mb-2 flex items-center gap-2">
+              <i class="fa-solid fa-chart-bar text-amber-600"></i>
+              <span>أولاً: التحليل الكمي وقراءة المؤشرات</span>
+            </h4>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              يوضح الرسم التالي توزيع التقييمات الرقمية التي قدمها أولياء الأمور لكل مبادرة وفق مقياس من خمس درجات. ويظهر تركز الاستجابات في الدرجتين <strong>(٥)</strong> و<strong>(٤)</strong>، مع وجود عدد محدود من التقييمات المتوسطة.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- الرسم البياني لتوزيع التقييمات الرقمية (5 إلى 1) -->
+            <div class="lg:col-span-6 bg-slate-50 border border-slate-200 rounded-2xl p-4">
+              <h5 class="text-sm font-black text-center text-emeraldRoyal-950 mb-2">توزيع التقييمات الرقمية للمبادرتين (من ٥ درجات)</h5>
+              <div class="relative h-72 w-full">
+                <canvas id="parentRatingsChart"></canvas>
+              </div>
+            </div>
+
+            <!-- جدول تفصيل التقييمات -->
+            <div class="lg:col-span-6 space-y-4">
+              <h5 class="font-black text-emeraldRoyal-900 text-base">تفصيل التقييمات</h5>
+              <div class="overflow-x-auto rounded-xl border border-slate-200 shadow-sm">
+                <table class="w-full text-xs sm:text-sm text-center">
+                  <thead class="bg-emeraldRoyal-900 text-white">
+                    <tr>
+                      <th class="p-3 text-right">المبادرة</th>
+                      <th class="p-3">ممتاز (٥)</th>
+                      <th class="p-3">جيد جداً (٤)</th>
+                      <th class="p-3">متوسط (٣)</th>
+                      <th class="p-3 text-amber-300">المتوسط العام</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 bg-white font-bold">
+                    <tr>
+                      <td class="p-3 text-right font-black text-blue-900 bg-blue-50/50">بسلوكي أرتقي</td>
+                      <td class="p-3 text-emerald-700 font-black">١٧ (٨١.٠٪)</td>
+                      <td class="p-3 text-sky-700">٢ (٩.٥٪)</td>
+                      <td class="p-3 text-amber-600">٢ (٩.٥٪)</td>
+                      <td class="p-3 font-black text-emeraldRoyal-950" dir="ltr">4.71 / 5</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 text-right font-black text-amber-900 bg-amber-50/50">حصاد الأثر</td>
+                      <td class="p-3 text-emerald-700 font-black">١٥ (٦٨.٢٪)</td>
+                      <td class="p-3 text-sky-700">٤ (١٨.٢٪)</td>
+                      <td class="p-3 text-amber-600">٣ (١٣.٦٪)</td>
+                      <td class="p-3 font-black text-emeraldRoyal-950" dir="ltr">4.55 / 5</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="bg-emeraldRoyal-50 border-r-4 border-emeraldRoyal-700 p-3.5 rounded-xl text-xs sm:text-sm text-slate-800 space-y-1.5">
+                <p><strong>تفسير الرسم:</strong> حصلت مبادرة «بسلوكي أرتقي» على <strong>١٧ تقييماً</strong> بدرجة ممتاز، وتلقت «حصاد الأثر» <strong>١٥ تقييماً</strong> بدرجة ممتاز. أما بقية الاستجابات فتوزعت بين «جيد جداً» و«متوسط» (وانعدمت التقييمات في الدرجتين ٢ و١).</p>
+                <p class="text-slate-600"><strong>ملاحظة بيانات:</strong> بلغ عدد التقييمات الرقمية لمبادرة «بسلوكي أرتقي» ٢١ تقييماً من أصل ٢٢، بينما اكتملت التقييمات الـ ٢٢ لمبادرة «حصاد الأثر».</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ثانياً: مؤشر تأييد الاستمرار -->
+          <div class="border-t border-slate-200 pt-6 space-y-5">
+            <div>
+              <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                <span>ثانياً: مؤشر تأييد الاستمرار</span>
+              </h4>
+              <p class="text-sm text-slate-600">
+                أجاب <strong>٢٢ من أصل ٢٢ مشاركاً</strong> بـ«نعم» عن استمرار كل مبادرة، بما يعادل <strong>١٠٠٪</strong> لكلتيهما. ويعد ذلك مؤشراً قوياً على تقبل أولياء الأمور للمبادرتين ورغبتهم في استمرارهما.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-col items-center text-center">
+                <span class="font-black text-blue-900 text-base mb-3">مبادرة «بسلوكي أرتقي» (Basloki Artaqi)</span>
+                <div class="relative w-44 h-44 flex items-center justify-center">
+                  <canvas id="continueChartBasloki"></canvas>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                    <span class="text-2xl font-black text-slate-900">١٠٠٪</span>
+                    <span class="text-xs font-bold text-blue-700">نعم (Yes)</span>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-slate-600 mt-3">٢٢ من ٢٢ مشاركاً أيدوا الاستمرار</span>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 flex flex-col items-center text-center">
+                <span class="font-black text-amber-900 text-base mb-3">مبادرة «حصاد الأثر» (Hasad Al Athar)</span>
+                <div class="relative w-44 h-44 flex items-center justify-center">
+                  <canvas id="continueChartHasad"></canvas>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                    <span class="text-2xl font-black text-slate-900">١٠٠٪</span>
+                    <span class="text-xs font-bold text-amber-700">نعم (Yes)</span>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-slate-600 mt-3">٢٢ من ٢٢ مشاركاً أيدوا الاستمرار</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ثالثاً: تحليل الملاحظات النوعية + رابعاً: التوصيات التطويرية الست -->
+        <div class="gold-gradient-border p-6 sm:p-8 space-y-8">
+          <div class="space-y-4">
+            <div>
+              <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-comments text-amber-600"></i>
+                <span>ثالثاً: تحليل الملاحظات النوعية</span>
+              </h4>
+              <p class="text-sm text-slate-600">
+                تكشف الإجابات المفتوحة عن مجموعة من الرسائل التربوية التي تساعد على فهم جوانب القوة وما يمكن تطويره. وفيما يلي أبرز المحاور المستخلصة من تعليقات أولياء الأمور:
+              </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200">
+              <table class="w-full text-sm text-right">
+                <thead class="bg-emeraldRoyal-900 text-white">
+                  <tr>
+                    <th class="p-3.5 w-1/4">المحور</th>
+                    <th class="p-3.5 w-2/5">ما ورد في تعليقات أولياء الأمور</th>
+                    <th class="p-3.5 w-1/3">الدلالة التربوية</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">الرضا والتقدير</td>
+                    <td class="p-3.5">وصف المبادرات بأنها مفيدة وجميلة ومميزة، مع توجيه الشكر للقائمين عليها.</td>
+                    <td class="p-3.5 text-slate-700">تعزيز الثقة بين الأسرة والمدرسة وإبراز قيمة المبادرات.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">السلوك والانضباط</td>
+                    <td class="p-3.5">الإشارة إلى تعزيز السلوك الإيجابي والأخلاق الحميدة وحب المذاكرة والالتزام والانضباط الصفي.</td>
+                    <td class="p-3.5 text-slate-700">ربط المبادرات بسلوكيات يومية قابلة للملاحظة.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">توسيع التحفيز</td>
+                    <td class="p-3.5">اقتراح زيادة عدد البطاقات لتشجيع عدد أكبر من الطلبة.</td>
+                    <td class="p-3.5 text-slate-700">توسيع دائرة المشاركة وإتاحة فرص تقدير أكثر شمولاً.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">الثقة والمهارات</td>
+                    <td class="p-3.5">الدعوة إلى دعم ثقة الطلبة بأنفسهم وتنمية حل المشكلات والعمل الجماعي.</td>
+                    <td class="p-3.5 text-slate-700">تطوير المبادرات لتشمل المهارات الشخصية والاجتماعية.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">الاستمرارية والتطوير</td>
+                    <td class="p-3.5">التأكيد على استمرار المبادرات وجعلها أعمق وأكثر أثراً.</td>
+                    <td class="p-3.5 text-slate-700">الانتقال من تنفيذ المبادرة إلى قياس أثرها وتحسينها.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="bg-amber-50 border-r-4 border-amber-500 p-3.5 rounded-xl text-xs sm:text-sm text-amber-950">
+              <strong>تنبيه تحليلي:</strong> وردت بعض الردود القصيرة أو غير المرتبطة مباشرة بالمبادرات، مثل «لا تعليق» و«لا يوجد»؛ ولم تُحتسب هذه الردود بوصفها مقترحات تطوير.
+            </div>
+          </div>
+
+          <!-- رابعاً: التوصيات التطويرية الست -->
+          <div class="border-t border-slate-200 pt-6 space-y-4">
+            <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 flex items-center gap-2">
+              <i class="fa-solid fa-lightbulb text-amber-600"></i>
+              <span>رابعاً: التوصيات التطويرية</span>
+            </h4>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">١</span>
+                  <span>توسيع فرص التحفيز</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">زيادة عدد البطاقات التحفيزية وتنويع معايير التقدير لتشمل التقدم والجهد والسلوك الإيجابي.</p>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">٢</span>
+                  <span>تعزيز الشمول والعدالة</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إتاحة فرص المشاركة والتقدير لمختلف مستويات الطلبة وقدراتهم.</p>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">٣</span>
+                  <span>تنمية المهارات</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إدراج أنشطة قصيرة تعزز الثقة بالنفس وحل المشكلات والعمل الجماعي.</p>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">٤</span>
+                  <span>توثيق الأثر</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">جمع شواهد واقعية على التحسن السلوكي والتعليمي، ومشاركة نماذج مناسبة مع أولياء الأمور.</p>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">٥</span>
+                  <span>تفعيل الشراكة الأسرية</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إشراك الأسرة في متابعة السلوك الإيجابي وتقديم تغذية راجعة داعمة.</p>
+              </div>
+
+              <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-1.5">
+                <div class="flex items-center gap-2 font-black text-emeraldRoyal-900">
+                  <span class="w-7 h-7 rounded-lg bg-emeraldRoyal-900 text-amber-300 text-xs flex items-center justify-center">٦</span>
+                  <span>قياس التحسن</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">إعادة تطبيق الاستبيان في نهاية الفصل ومقارنة النتائج، مع الاستفادة من الملاحظات الصفية.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- خامساً: خطة التحسين المقترحة + سادساً: الاستنتاج العام والملاحظات المنهجية -->
+        <div class="glass-card rounded-2xl p-6 sm:p-8 space-y-8">
+          <div class="space-y-4">
+            <div>
+              <h4 class="text-lg sm:text-xl font-black text-emeraldRoyal-950 mb-1 flex items-center gap-2">
+                <i class="fa-solid fa-road text-amber-600"></i>
+                <span>خامساً: خطة التحسين المقترحة للفصل الدراسي القادم</span>
+              </h4>
+              <p class="text-sm text-slate-600">
+                تحويل نتائج الاستبيان إلى إجراءات عملية يضمن أن تكون آراء أولياء الأمور مدخلاً للتطوير المستمر، لا مجرد مؤشرات رضا.
+              </p>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200">
+              <table class="w-full text-sm text-right">
+                <thead class="bg-emeraldRoyal-900 text-white">
+                  <tr>
+                    <th class="p-3.5 w-1/4">الإجراء</th>
+                    <th class="p-3.5 w-2/5">آلية التنفيذ</th>
+                    <th class="p-3.5 w-1/3">دليل المتابعة</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">استمرار المبادرتين</td>
+                    <td class="p-3.5">مواصلة التطبيق مع مراجعة آليات التنفيذ وأهداف كل مبادرة.</td>
+                    <td class="p-3.5 font-bold text-slate-700">خطة تنفيذ محدثة.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">توسيع التحفيز</td>
+                    <td class="p-3.5">زيادة البطاقات وتحديد معايير متنوعة وواضحة للتقدير.</td>
+                    <td class="p-3.5 font-bold text-slate-700">سجل البطاقات والتكريم.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">تنمية المهارات</td>
+                    <td class="p-3.5">إدراج مواقف وأنشطة لحل المشكلات والعمل الجماعي والثقة بالنفس.</td>
+                    <td class="p-3.5 font-bold text-slate-700">ملاحظات صفية ونماذج أعمال.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">توثيق الأثر</td>
+                    <td class="p-3.5">رصد أمثلة محددة للتغير السلوكي والتعليمي لدى الطلبة.</td>
+                    <td class="p-3.5 font-bold text-slate-700">سجل شواهد قبلية وبعدية.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3.5 font-black text-emeraldRoyal-900 bg-emeraldRoyal-50/50">إعادة قياس الرضا</td>
+                    <td class="p-3.5">تطبيق الاستبيان مجدداً في نهاية الفصل وتحليل التغير في النتائج.</td>
+                    <td class="p-3.5 font-bold text-slate-700">تقرير مقارنة ختامي.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- سادساً: الاستنتاج العام والملاحظات المنهجية -->
+          <div class="bg-emeraldRoyal-950 text-white rounded-2xl p-6 space-y-4 border-t-4 border-amber-400">
+            <h4 class="text-lg sm:text-xl font-black text-amber-300 flex items-center gap-2">
+              <i class="fa-solid fa-award"></i>
+              <span>سادساً: الاستنتاج العام</span>
+            </h4>
+            <p class="text-sm text-emerald-50 leading-relaxed">
+              أظهرت نتائج الاستبيان مستوى مرتفعاً من الرضا عن مبادرتي «بسلوكي أرتقي» و«حصاد الأثر»، وأكدت رغبة جميع المشاركين في استمرارهما. كما قدمت الملاحظات النوعية فرصاً واضحة لتعزيز التحفيز وتنمية مهارات الطلبة وتوثيق الأثر التربوي.
+            </p>
+            <p class="text-sm text-emerald-50 leading-relaxed">
+              وعليه، يوصى باستمرار المبادرتين خلال الفصل الدراسي القادم وفق خطة تطويرية تتضمن مؤشرات قابلة للمتابعة، وتجمع بين التحفيز والممارسة اليومية وقياس التغير الفعلي في سلوك الطلبة وتعلمهم.
+            </p>
+            <div class="bg-white/10 border border-amber-400/40 rounded-xl p-3.5 text-center font-black text-amber-300 text-sm sm:text-base">
+              من التحفيز إلى الأثر ... نحو بيئة مدرسية تُقدّر السلوك الإيجابي وتبني المهارات.
+            </div>
+
+            <div class="pt-3 border-t border-emerald-800 text-xs text-emerald-200 space-y-1">
+              <strong class="text-amber-300 block">ملاحظات منهجية:</strong>
+              <p>• عدد المشاركين: ٢٢ ولي أمر • تقييم «بسلوكي أرتقي»: ٢١ إجابة رقمية • تقييم «حصاد الأثر»: ٢٢ إجابة رقمية.</p>
+              <p>• تم احتساب المتوسطات والنسب من الإجابات الرقمية المتاحة • النتائج تعكس آراء المشاركين، ولا تثبت وحدها حدوث تحسن سلوكي سببي؛ لذا ينبغي دعمها بشواهد ومقارنة قبلية وبعدية.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         القسم الخامس: سجل برامج الإنماء المهني والتوظيف التقني (بطاقات QR)
+    ====================================================================== -->
+    <section id="development" class="section-reveal space-y-8">
+      <!-- عنوان القسم -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-2 border-amber-500/40 pb-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emeraldRoyal-800 to-emeraldRoyal-950 text-amber-400 flex items-center justify-center text-2xl shadow-md">
+            <i class="fa-solid fa-qrcode"></i>
+          </div>
+          <div>
+            <span class="text-xs font-extrabold text-amber-700 tracking-wide">التطوير المستمر والتقنية</span>
+            <h2 class="text-2xl sm:text-3xl font-black text-emeraldRoyal-950">سجل برامج الإنماء المهني والتوظيف التقني</h2>
+          </div>
+        </div>
+        <span class="inline-flex items-center gap-2 bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-extrabold px-4 py-2 rounded-full">
+          <i class="fa-solid fa-mobile-screen-button text-amber-600"></i>
+          توثيق رقمي تفاعلي عبر رمز الاستجابة السريعة (QR)
+        </span>
+      </div>
+
+      <!-- شبكة بطاقات الإنماء المهني الأربعة -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 1. حصة تطبيقية درس التماثل -->
+        <div class="gold-gradient-border p-5 flex flex-col sm:flex-row items-center justify-between gap-4 hover:shadow-xl transition">
+          <div class="space-y-2 text-center sm:text-right flex-1">
+            <span class="inline-block bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-extrabold px-3 py-1 rounded-full">
+              <i class="fa-solid fa-calendar-day text-amber-600 ml-1"></i> تاريخ ٢٩ / ١٠ / ٢٠٢٦م
+            </span>
+            <h4 class="text-lg font-black text-emeraldRoyal-950">حصة تطبيقية (درس التماثل)</h4>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              تنفيذ حصة تطبيقية نموذجية في مادة الرياضيات لدرس التماثل، مع توظيف الوسائل المحسوسة واستراتيجيات التعلم النشط.
+            </p>
+            <div class="pt-1 no-print">
+              <div class="flex gap-1.5">
+                <input id="qrInput-symmetry" type="url" dir="ltr" value="https://www.instagram.com/reel/DgHWGFAtgfU/?dmpr=anJ1cGJqbjA5bHdp"
+                  class="flex-1 text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-700 focus:outline-none focus:ring-2 focus:ring-emeraldRoyal-600" />
+                <button type="button" onclick="updateQrCode('symmetry')"
+                  class="bg-emeraldRoyal-800 hover:bg-emeraldRoyal-700 text-amber-300 text-xs font-bold px-2.5 py-1.5 rounded-lg cursor-pointer shrink-0" title="تحديث الباركود">
+                  <i class="fa-solid fa-rotate"></i>
+                </button>
+              </div>
+              <span id="qrStatus-symmetry" class="text-[11px] text-emerald-700 font-bold block mt-1">الرابط مفعل وجاهز للمسح</span>
+            </div>
+          </div>
+          <div class="bg-white border-2 border-slate-800 rounded-xl p-2.5 text-center shrink-0">
+            <div id="qrcode-symmetry" class="w-28 h-28 mx-auto flex items-center justify-center bg-white"></div>
+            <span class="block mt-1.5 text-[11px] font-black bg-slate-900 text-amber-300 px-2.5 py-0.5 rounded">!قم بمسحي</span>
+          </div>
+        </div>
+
+        <!-- 2. ورشة نقل الأثر للبرنامج التدريبي iSpring Suite 11 -->
+        <div class="gold-gradient-border p-5 flex flex-col sm:flex-row items-center justify-between gap-4 hover:shadow-xl transition">
+          <div class="space-y-2 text-center sm:text-right flex-1">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+              <span class="inline-block bg-amber-100 text-amber-900 text-xs font-extrabold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-laptop-code text-amber-600 ml-1"></i> نقل أثر تدريبي
+              </span>
+              <span class="inline-block bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-extrabold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-calendar-day text-amber-600 ml-1"></i> تاريخ ٤ / ١١ / ٢٠٢٦م
+              </span>
+            </div>
+            <h4 class="text-lg font-black text-emeraldRoyal-950">ورشة «نقل الأثر للبرنامج التدريبي iSpring Suite 11»</h4>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              تقديم مشغل تدريبي لنقل أثر برنامج iSpring Suite 11 في تصميم الأنشطة الرقمية التفاعلية والاختبارات الإلكترونية.
+            </p>
+            <div class="pt-1 no-print">
+              <div class="flex gap-1.5">
+                <input id="qrInput-ispring" type="url" dir="ltr" value="https://view.page/p/FCsu8x"
+                  class="flex-1 text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-700 focus:outline-none focus:ring-2 focus:ring-emeraldRoyal-600" />
+                <button type="button" onclick="updateQrCode('ispring')"
+                  class="bg-emeraldRoyal-800 hover:bg-emeraldRoyal-700 text-amber-300 text-xs font-bold px-2.5 py-1.5 rounded-lg cursor-pointer shrink-0" title="تحديث الباركود">
+                  <i class="fa-solid fa-rotate"></i>
+                </button>
+              </div>
+              <span id="qrStatus-ispring" class="text-[11px] text-emerald-700 font-bold block mt-1">الرابط مفعل وجاهز للمسح</span>
+            </div>
+          </div>
+          <div class="bg-white border-2 border-slate-800 rounded-xl p-2.5 text-center shrink-0">
+            <div id="qrcode-ispring" class="w-28 h-28 mx-auto flex items-center justify-center bg-white"></div>
+            <span class="block mt-1.5 text-[11px] font-black bg-slate-900 text-amber-300 px-2.5 py-0.5 rounded">!قم بمسحي</span>
+          </div>
+        </div>
+
+        <!-- 3. دورة تدريبية حول استراتيجيات التعليم المتمايز -->
+        <div class="gold-gradient-border p-5 flex flex-col sm:flex-row items-center justify-between gap-4 hover:shadow-xl transition">
+          <div class="space-y-2 text-center sm:text-right flex-1">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+              <span class="inline-block bg-purple-100 text-purple-900 text-xs font-extrabold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-users-gear text-purple-700 ml-1"></i> استراتيجيات التدريس
+              </span>
+              <span class="inline-block bg-emeraldRoyal-100 text-emeraldRoyal-900 text-xs font-extrabold px-3 py-1 rounded-full">
+                <i class="fa-solid fa-calendar-day text-amber-600 ml-1"></i> تاريخ ٢١ / ١١ / ٢٠٢٦م
+              </span>
+            </div>
+            <h4 class="text-lg font-black text-emeraldRoyal-950">دورة تدريبية حول استراتيجيات التعليم المتمايز</h4>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              تم من خلال الدورة شرح استراتيجية <strong>«فكر، زاوج، شارك»</strong> وكيفية تطبيقها بفاعلية في حصص الرياضيات والعلوم.
+            </p>
+            <div class="pt-1 no-print">
+              <div class="flex gap-1.5">
+                <input id="qrInput-diff" type="url" dir="ltr" value="https://view.page/p/bbrNR0"
+                  class="flex-1 text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-700 focus:outline-none focus:ring-2 focus:ring-emeraldRoyal-600" />
+                <button type="button" onclick="updateQrCode('diff')"
+                  class="bg-emeraldRoyal-800 hover:bg-emeraldRoyal-700 text-amber-300 text-xs font-bold px-2.5 py-1.5 rounded-lg cursor-pointer shrink-0" title="تحديث الباركود">
+                  <i class="fa-solid fa-rotate"></i>
+                </button>
+              </div>
+              <span id="qrStatus-diff" class="text-[11px] text-emerald-700 font-bold block mt-1">الرابط مفعل وجاهز للمسح</span>
+            </div>
+          </div>
+          <div class="bg-white border-2 border-slate-800 rounded-xl p-2.5 text-center shrink-0">
+            <div id="qrcode-diff" class="w-28 h-28 mx-auto flex items-center justify-center bg-white"></div>
+            <span class="block mt-1.5 text-[11px] font-black bg-slate-900 text-amber-300 px-2.5 py-0.5 rounded">!قم بمسحي</span>
+          </div>
+        </div>
+
+        <!-- 4. تفعيل السبورة التفاعلية -->
+        <div class="gold-gradient-border p-5 flex flex-col sm:flex-row items-center justify-between gap-4 hover:shadow-xl transition">
+          <div class="space-y-2 text-center sm:text-right flex-1">
+            <span class="inline-block bg-teal-100 text-teal-900 text-xs font-extrabold px-3 py-1 rounded-full">
+              <i class="fa-solid fa-display text-teal-700 ml-1"></i> توظيف التقنية
+            </span>
+            <h4 class="text-lg font-black text-emeraldRoyal-950">تفعيل السبورة التفاعلية</h4>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              توظيف تقنيات السبورة التفاعلية في المواقف الصفية لتعزيز تفاعل الطلبة وتبسيط المفاهيم الرياضية والعلمية.
+            </p>
+            <div class="pt-1 no-print">
+              <div class="flex gap-1.5">
+                <input id="qrInput-smartboard" type="url" dir="ltr" value="https://afuq-edu.github.io/p/#k87bnxa.2KMuINij2YXZitix2Kkg2KfZhNio2LHZitmD2YrYqQ"
+                  class="flex-1 text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 bg-slate-50 text-slate-700 focus:outline-none focus:ring-2 focus:ring-emeraldRoyal-600" />
+                <button type="button" onclick="updateQrCode('smartboard')"
+                  class="bg-emeraldRoyal-800 hover:bg-emeraldRoyal-700 text-amber-300 text-xs font-bold px-2.5 py-1.5 rounded-lg cursor-pointer shrink-0" title="تحديث الباركود">
+                  <i class="fa-solid fa-rotate"></i>
+                </button>
+              </div>
+              <span id="qrStatus-smartboard" class="text-[11px] text-emerald-700 font-bold block mt-1">الرابط مفعل وجاهز للمسح</span>
+            </div>
+          </div>
+          <div class="bg-white border-2 border-emeraldRoyal-800 rounded-2xl p-2.5 text-center shrink-0">
+            <div id="qrcode-smartboard" class="w-28 h-28 mx-auto flex items-center justify-center bg-white"></div>
+            <span class="block mt-1.5 text-[11px] font-black text-emeraldRoyal-900">!قم بمسحي</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- تذييل الصفحة الفاخر -->
+  <footer class="royal-pattern text-white border-t-4 border-amber-500 mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
+      <div>
+        <h4 class="font-black text-amber-300 text-base">ملف الإنجاز الإلكتروني — أ. أميرة بنت ماهل بن عبيد البريكية</h4>
+        <p class="text-xs text-emerald-200 mt-1">معلمة مجال ثاني | مدرسة شواطئ المعرفة (١–٤) | محافظة شمال الباطنة</p>
+      </div>
+      <div class="text-xs text-amber-200 font-bold">
+        العام الدراسي ٢٠٢٦ – ٢٠٢٧م • سلطنة عُمان
+      </div>
+    </div>
+  </footer>
+
+  <!-- السكربتات التفاعلية والرسوم البيانية -->
+  <script>
+    // 1. قائمة الجوال
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    // 2. تأثير الظهور التدريجي للأقسام عند التمرير
+    const revealElements = document.querySelectorAll('.section-reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08 });
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 3. توليد صفوف استمارة حصاد الأثر (1 إلى 32)
+    const rosterBody = document.getElementById('rosterTableBody');
+    const arabicDigits = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+    function toArabicNum(num) {
+      return String(num).split('').map(d => arabicDigits[parseInt(d, 10)] || d).join('');
+    }
+    if (rosterBody) {
+      let rowsHtml = '';
+      for (let i = 1; i <= 32; i++) {
+        rowsHtml += `
+          <tr class="hover:bg-emerald-50/50">
+            <td class="border border-slate-300 p-1.5 font-bold bg-slate-50">${toArabicNum(i)}</td>
+            <td class="border border-slate-300 p-1.5 text-right text-slate-400">........................................</td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+            <td class="border border-slate-300 p-1.5"></td>
+          </tr>
+        `;
+      }
+      rosterBody.innerHTML = rowsHtml;
+    }
+
+    // زر إظهار/إخفاء استمارة الرصد
+    const toggleRosterBtn = document.getElementById('toggleRosterBtn');
+    const rosterContainer = document.getElementById('rosterContainer');
+    const rosterBtnText = document.getElementById('rosterBtnText');
+    const rosterBtnIcon = document.getElementById('rosterBtnIcon');
+    if (toggleRosterBtn) {
+      toggleRosterBtn.addEventListener('click', () => {
+        const isHidden = rosterContainer.classList.contains('hidden');
+        rosterContainer.classList.toggle('hidden');
+        rosterBtnText.textContent = isHidden ? 'إخفاء الاستمارة' : 'عرض الاستمارة';
+        rosterBtnIcon.className = isHidden ? 'fa-solid fa-chevron-up' : 'fa-solid fa-chevron-down';
+      });
+    }
+
+    // 4. التبديل بين تبويبات تحليل حصاد الأثر (الصف ٢/٤ والصف ٢/٣)
+    function switchHasadTab(tabId) {
+      const btn24 = document.getElementById('tabBtn24');
+      const btn23 = document.getElementById('tabBtn23');
+      const content24 = document.getElementById('tabContent24');
+      const content23 = document.getElementById('tabContent23');
+
+      if (tabId === '24') {
+        content24.classList.remove('hidden');
+        content23.classList.add('hidden');
+        btn24.className = 'px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer';
+        btn23.className = 'px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer';
+      } else {
+        content23.classList.remove('hidden');
+        content24.classList.add('hidden');
+        btn23.className = 'px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer';
+        btn24.className = 'px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer';
+      }
+    }
+
+
+    // 4ب. التبديل بين تبويبات قياس الأثر (القبلي والبعدي للصفين ٢/٣ و ٢/٤)
+    function switchImpactTab(tabId) {
+      const btn23 = document.getElementById('impactTabBtn23');
+      const btn24 = document.getElementById('impactTabBtn24');
+      const content23 = document.getElementById('impactContent23');
+      const content24 = document.getElementById('impactContent24');
+
+      if (tabId === '23') {
+        content23.classList.remove('hidden');
+        content24.classList.add('hidden');
+        btn23.className = 'px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer';
+        btn24.className = 'px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer';
+      } else {
+        content24.classList.remove('hidden');
+        content23.classList.add('hidden');
+        btn24.className = 'px-4 py-2 rounded-lg text-sm font-black bg-emeraldRoyal-900 text-amber-300 shadow transition cursor-pointer';
+        btn23.className = 'px-4 py-2 rounded-lg text-sm font-black text-slate-600 hover:text-emeraldRoyal-900 transition cursor-pointer';
+      }
+    }
+
+    // 5. بطاقة سباق النجوم التفاعلية (20 نجمة)
+    const starsGrid = document.getElementById('starsGrid');
+    const starCounter = document.getElementById('starCounter');
+    const starVictoryBanner = document.getElementById('starVictoryBanner');
+
+    function updateStarCounter() {
+      const activeCount = document.querySelectorAll('.star-btn.active').length;
+      starCounter.textContent = `${toArabicNum(activeCount)} / ٢٠`;
+      if (activeCount === 20) {
+        starVictoryBanner.classList.remove('hidden');
+      } else {
+        starVictoryBanner.classList.add('hidden');
+      }
+    }
+
+    function resetStars() {
+      document.querySelectorAll('.star-btn').forEach(btn => btn.classList.remove('active'));
+      updateStarCounter();
+    }
+
+    if (starsGrid) {
+      for (let s = 1; s <= 20; s++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'star-btn bg-white border-2 border-dashed border-purple-400 rounded-2xl py-3 px-2 flex flex-col items-center justify-center gap-1 text-purple-800 font-black text-sm shadow-sm cursor-pointer';
+        btn.innerHTML = `<i class="fa-solid fa-star text-lg"></i><span>${toArabicNum(s)}</span>`;
+        btn.addEventListener('click', () => {
+          btn.classList.toggle('active');
+          updateStarCounter();
+        });
+        starsGrid.appendChild(btn);
+      }
+    }
+
+    // 6. تهيئة الرسوم البيانية التفاعلية (Chart.js)
+    window.addEventListener('DOMContentLoaded', () => {
+      Chart.defaults.font.family = "'Cairo', 'Tajawal', sans-serif";
+      Chart.defaults.font.weight = 'bold';
+
+      // أ) رسم الاختبار التشخيصي
+      const diagCtx = document.getElementById('diagnosticChart');
+      if (diagCtx) {
+        new Chart(diagCtx, {
+          type: 'bar',
+          data: {
+            labels: ['الضعف', 'الأعداد الزوجية والفردية', 'السلاسل العددية', 'الأزواج العددية', 'الجمع', 'الطرح', 'العد'],
+            datasets: [
+              {
+                label: 'الصف الثاني / ثالث (٣١ طالباً)',
+                data: [26, 13, 14, 11, 18, 15, 22],
+                backgroundColor: '#047857',
+                borderRadius: 6,
+              },
+              {
+                label: 'الصف الثاني / رابع (٣٣ طالباً)',
+                data: [23, 13, 13, 16, 16, 13, 18],
+                backgroundColor: '#f59e0b',
+                borderRadius: 6,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { position: 'top' },
+              tooltip: { rtl: true }
+            },
+            scales: {
+              y: { beginAtZero: true, max: 30, grid: { color: '#e2e8f0' } },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // ب) رسم حصاد الأثر - الصف ٢/٤
+      const hasad24Ctx = document.getElementById('hasadChart24');
+      if (hasad24Ctx) {
+        new Chart(hasad24Ctx, {
+          type: 'bar',
+          data: {
+            labels: ['ع ١', 'ع ٢', 'ع ٣', 'ع ٤', 'ع ٥', 'ع ٦', 'ع ٧', 'ع ٨', 'ع ٩', 'ع ١٠'],
+            datasets: [
+              {
+                label: 'حقق المستوى (٤، ٥، ٦)',
+                data: [22, 21, 21, 24, 24, 23, 23, 30, 30, 29],
+                backgroundColor: '#16a34a',
+                borderRadius: 4,
+              },
+              {
+                label: 'متوسط (٢، ٣)',
+                data: [3, 7, 5, 7, 5, 6, 10, 3, 3, 3],
+                backgroundColor: '#f59e0b',
+                borderRadius: 4,
+              },
+              {
+                label: 'دون المستوى (٠، ١)',
+                data: [8, 5, 7, 2, 4, 4, 0, 0, 0, 1],
+                backgroundColor: '#dc2626',
+                borderRadius: 4,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: { beginAtZero: true, max: 35 },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // ج) رسم حصاد الأثر - الصف ٢/٣
+      const hasad23Ctx = document.getElementById('hasadChart23');
+      if (hasad23Ctx) {
+        new Chart(hasad23Ctx, {
+          type: 'bar',
+          data: {
+            labels: ['ع ١', 'ع ٢', 'ع ٣', 'ع ٤', 'ع ٥', 'ع ٦', 'ع ٧', 'ع ٨', 'ع ٩', 'ع ١٠'],
+            datasets: [
+              {
+                label: 'حقق المستوى (٤، ٥، ٦)',
+                data: [19, 25, 19, 25, 19, 21, 25, 25, 21, 26],
+                backgroundColor: '#16a34a',
+                borderRadius: 4,
+              },
+              {
+                label: 'متوسط (٢، ٣)',
+                data: [7, 1, 8, 6, 10, 8, 6, 6, 10, 5],
+                backgroundColor: '#f59e0b',
+                borderRadius: 4,
+              },
+              {
+                label: 'دون المستوى (٠، ١)',
+                data: [5, 5, 4, 0, 2, 2, 0, 0, 0, 0],
+                backgroundColor: '#dc2626',
+                borderRadius: 4,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: { beginAtZero: true, max: 35 },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+
+      // ج٢) رسم قياس الأثر (قبلي وبعدي) - الصف ٢/٣
+      const impact23Ctx = document.getElementById('impactChart23');
+      if (impact23Ctx) {
+        new Chart(impact23Ctx, {
+          type: 'bar',
+          data: {
+            labels: ['الضعف', 'الزوجية والفردية', 'السلاسل العددية', 'الأزواج العددية', 'الجمع', 'الطرح', 'العد'],
+            datasets: [
+              {
+                label: 'القياس القبلي %',
+                data: [83.9, 41.9, 45.2, 35.5, 58.1, 48.4, 71.0],
+                backgroundColor: '#94a3b8',
+                borderRadius: 6,
+              },
+              {
+                label: 'القياس البعدي %',
+                data: [100.0, 83.9, 93.5, 83.9, 87.1, 96.8, 90.3],
+                backgroundColor: '#047857',
+                borderRadius: 6,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 105,
+                ticks: { callback: (value) => value + '٪' }
+              },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // ج٣) رسم قياس الأثر (قبلي وبعدي) - الصف ٢/٤
+      const impact24Ctx = document.getElementById('impactChart24');
+      if (impact24Ctx) {
+        new Chart(impact24Ctx, {
+          type: 'bar',
+          data: {
+            labels: ['الضعف', 'الزوجية والفردية', 'السلاسل العددية', 'الأزواج العددية', 'الجمع', 'الطرح', 'العد'],
+            datasets: [
+              {
+                label: 'القياس القبلي %',
+                data: [69.7, 39.4, 39.4, 48.5, 48.5, 39.4, 54.5],
+                backgroundColor: '#94a3b8',
+                borderRadius: 6,
+              },
+              {
+                label: 'القياس البعدي %',
+                data: [84.8, 81.8, 90.9, 84.8, 81.8, 87.9, 87.9],
+                backgroundColor: '#d97706',
+                borderRadius: 6,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 105,
+                ticks: { callback: (value) => value + '٪' }
+              },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // د) رسم مبادرة بسلوكي أرتقي
+      const sulookiCtx = document.getElementById('sulookiChart');
+      if (sulookiCtx) {
+        new Chart(sulookiCtx, {
+          type: 'bar',
+          data: {
+            labels: ['الاحترام والأدب', 'المحافظة على النظافة', 'التعاون مع الآخرين', 'الالتزام والنظام'],
+            datasets: [
+              {
+                label: 'الصف الثاني / ٣ (٣١ طالباً) %',
+                data: [95, 90, 60, 85],
+                backgroundColor: '#065f46',
+                borderRadius: 8,
+              },
+              {
+                label: 'الصف الثاني / ٤ (٣٣ طالباً) %',
+                data: [92, 88, 68, 82],
+                backgroundColor: '#d97706',
+                borderRadius: 8,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 100,
+                ticks: { callback: (value) => value + '٪' }
+              },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // هـ) رسم توزيع تقييمات أولياء الأمور (من 5 إلى 1)
+      const parentRatingsCtx = document.getElementById('parentRatingsChart');
+      if (parentRatingsCtx) {
+        new Chart(parentRatingsCtx, {
+          type: 'bar',
+          data: {
+            labels: ['ممتاز (٥)', 'جيد جداً (٤)', 'متوسط (٣)', 'مقبول (٢)', 'ضعيف (١)'],
+            datasets: [
+              {
+                label: 'بسلوكي أرتقي (Basloki Artaqi)',
+                data: [17, 2, 2, 0, 0],
+                backgroundColor: '#1d4ed8',
+                borderRadius: 6,
+              },
+              {
+                label: 'حصاد الأثر (Hasad Al Athar)',
+                data: [15, 4, 3, 0, 0],
+                backgroundColor: '#f97316',
+                borderRadius: 6,
+              }
+            ]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { position: 'top' } },
+            scales: {
+              y: {
+                beginAtZero: true,
+                max: 20,
+                ticks: { stepSize: 2 }
+              },
+              x: { grid: { display: false } }
+            }
+          }
+        });
+      }
+
+      // و) مخططات تأييد الاستمرار الدائرية (100% نعم)
+      const doughnutOptions = {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '72%',
+        plugins: {
+          legend: { display: false },
+          tooltip: { enabled: true }
+        }
+      };
+
+      const continueBaslokiCtx = document.getElementById('continueChartBasloki');
+      if (continueBaslokiCtx) {
+        new Chart(continueBaslokiCtx, {
+          type: 'doughnut',
+          data: {
+            labels: ['نعم (Yes)', 'لا (No)'],
+            datasets: [{
+              data: [100, 0],
+              backgroundColor: ['#1d4ed8', '#e2e8f0'],
+              borderWidth: 0
+            }]
+          },
+          options: doughnutOptions
+        });
+      }
+
+      const continueHasadCtx = document.getElementById('continueChartHasad');
+      if (continueHasadCtx) {
+        new Chart(continueHasadCtx, {
+          type: 'doughnut',
+          data: {
+            labels: ['نعم (Yes)', 'لا (No)'],
+            datasets: [{
+              data: [100, 0],
+              backgroundColor: ['#d97706', '#e2e8f0'],
+              borderWidth: 0
+            }]
+          },
+          options: doughnutOptions
+        });
+      }
+
+      // 7. توليد رموز الاستجابة السريعة (QR Codes) الحقيقية والقابلة للمسح
+      initAllQrCodes();
+    });
+
+    // دالة توليد وتحديث رمز QR لأي بطاقة
+    function renderQrForKey(key, rawUrl) {
+      const container = document.getElementById(`qrcode-${key}`);
+      const statusEl = document.getElementById(`qrStatus-${key}`);
+      if (!container) return;
+
+      container.innerHTML = '';
+      const trimmedUrl = (rawUrl || '').trim();
+
+      if (!trimmedUrl) {
+        container.innerHTML = `<div class="text-[10px] font-bold text-slate-400 text-center px-1">لا يوجد رابط<br>بعد</div>`;
+        if (statusEl && key === 'parent') {
+          statusEl.textContent = 'بانتظار إضافة رابط استمارة أولياء الأمور لتوليد رمز قابل للمسح.';
+          statusEl.className = 'text-[11px] text-amber-800 font-bold mt-1.5';
+        }
+        return;
+      }
+
+      try {
+        new QRCode(container, {
+          text: trimmedUrl,
+          width: 112,
+          height: 112,
+          colorDark: '#064e3b',
+          colorLight: '#ffffff',
+          correctLevel: QRCode.CorrectLevel.M
+        });
+        if (statusEl) {
+          statusEl.textContent = 'الرابط مفعل وجاهز للمسح';
+          statusEl.className = key === 'parent'
+            ? 'text-[11px] text-emerald-700 font-bold mt-1.5'
+            : 'text-[11px] text-emerald-700 font-bold block mt-1';
+        }
+      } catch (err) {
+        container.innerHTML = `<div class="text-[10px] font-bold text-rose-600 text-center">تعذر التوليد</div>`;
+      }
+    }
+
+    function updateQrCode(key) {
+      const inputEl = document.getElementById(`qrInput-${key}`);
+      if (!inputEl) return;
+      renderQrForKey(key, inputEl.value);
+    }
+
+    function copyQrLink(key) {
+      const inputEl = document.getElementById(`qrInput-${key}`);
+      const statusEl = document.getElementById(`qrStatus-${key}`);
+      if (!inputEl || !inputEl.value.trim()) return;
+      inputEl.select();
+      try {
+        document.execCommand('copy');
+        if (statusEl) {
+          statusEl.textContent = 'تم نسخ الرابط بنجاح';
+          statusEl.className = key === 'parent'
+            ? 'text-[11px] text-emerald-700 font-bold mt-1.5'
+            : 'text-[11px] text-emerald-700 font-bold block mt-1';
+        }
+      } catch (err) {
+        if (statusEl) {
+          statusEl.textContent = 'تعذر النسخ التلقائي، يمكنكِ النسخ يدوياً';
+        }
+      }
+    }
+
+    function initAllQrCodes() {
+      const keys = ['parent', 'symmetry', 'ispring', 'diff', 'smartboard'];
+      keys.forEach((key) => {
+        const inputEl = document.getElementById(`qrInput-${key}`);
+        renderQrForKey(key, inputEl ? inputEl.value : '');
+      });
+    }
+  </script>
+</body>
+</html>
